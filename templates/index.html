@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rotex Enterprise - Industrial Solutions & Retail Showrooms</title>
+
+    {% load static %}
+
+    <!-- Preconnect and DNS prefetch -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+
+    <!-- Critical resources preload -->
+    <link rel="preload" href="{% static 'assets/logo/logo_trans_wp.webp' %}" as="image" type="image/webp" />
+    <link rel="preload" href="{% static 'assets/logo/make_in_india_wp.webp' %}" as="image" type="image/webp" />
+    <link rel="preload" href="{% static 'assets/logo/icon_trans_wp.webp' %}" as="image" type="image/webp" />
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" as="style" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" />
+    </noscript>
+    
+    <!-- Additional Accessibility Enhancements -->
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <meta name="msapplication-config" content="{% static 'assets/favicon/browserconfig.xml' %}" />
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Rotex Enterprise - Leading manufacturer of industrial solutions, clean room furniture, and stainless steel fabrication. ISO certified company delivering quality products globally." />
+    <meta name="keywords" content="Rotex Enterprise, industrial manufacturing, clean room furniture, stainless steel fabrication, ISO certified manufacturer, custom fabrication, industrial solutions" />
+    <meta name="author" content="Rotex Enterprise" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.rotexenterprise.com" />
+    <meta name="language" content="en" />
+    <meta name="distribution" content="global" />
+    <meta name="rating" content="general" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:url" content="https://www.rotexenterprise.com" />
+    <meta property="og:title" content="Rotex Enterprise | Leading Industrial Manufacturing Solutions" />
+    <meta property="og:description" content="Premier manufacturer of industrial solutions, clean room furniture, and custom fabrication. Quality assured by ISO 9001:2015, 14001:2015, and 45001:2018 certifications." />
+    <meta property="og:image" content="{% static 'assets/logo/logo_trans.png' %}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rotex Enterprise - Industrial Products & Retail Showrooms" />
+    <meta name="twitter:description" content="Leading provider of industrial solutions and retail showrooms with a commitment to quality and innovation." />
+    <meta name="twitter:image" content="{% static 'assets/logo/logo_trans.png' %}" />
+    <meta name="twitter:site" content="@RotexEnterprise" />
+
+    <!-- Favicon and App Icons -->
+    <meta name="apple-mobile-web-app-title" content="Rotex" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="{% static 'assets/favicon/favicon-96x96.png' %}"
+      sizes="96x96"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="{% static 'assets/favicon/favicon.svg' %}"
+    />
+    <link
+      rel="shortcut icon"
+      href="{% static 'assets/favicon/favicon.ico' %}"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="{% static 'assets/favicon/apple-touch-icon.png' %}"
+    />
+    <link
+      rel="manifest"
+      href="{% static 'assets/favicon/site.webmanifest' %}"
+    />
+
+    <style>
+      /* Critical CSS */
+      body {
+        margin: 0;
+        font-family: 'Roboto', sans-serif;
+      }
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        background-color: #333;
+        color: #fff;
+      }
+      .hero {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: url('{% static 'assets/img/hero_bg_wp.webp' %}') no-repeat center center/cover;
+      }
+    </style>    
+
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" media="print" onload="this.media='all'"/>
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/></noscript>
+
+    {% load compress %}
+    {% compress css %}
+    <link rel="stylesheet" href="{% static 'assets/css/preloadar.css' %}" media="print" onload="this.media='all'"/>
+    <link rel="stylesheet" href="{% static 'assets/cdn/animate-min.css' %}" media="print" onload="this.media='all'"/>
+    <link rel="stylesheet" href="{% static 'assets/cdn/twitter-bs.css' %}" media="print" onload="this.media='all'"/>
+    <link rel="stylesheet" href="{% static 'assets/cdn/swiper-bundle.css' %}" media="print" onload="this.media='all'"/>
+    <noscript>
+      <link rel="stylesheet" href="{% static 'assets/css/preloadar.css' %}"/>
+      <link rel="stylesheet" href="{% static 'assets/cdn/animate-min.css' %}"/>
+      <link rel="stylesheet" href="{% static 'assets/cdn/twitter-bs.css' %}"/>
+      <link rel="stylesheet" href="{% static 'assets/cdn/swiper-bundle.css' %}"/>
+    </noscript>
+    <link rel="stylesheet" href="{% static 'assets/css/chatbot.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/navbar.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/enq-popup.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/footer.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/card-slider.css' %}"/>
+    <link rel="stylesheet" href="{% static 'assets/css/hero-slider.css' %}"/>
+    <link rel="stylesheet" href="{% static 'assets/css/index.css' %}" />
+
+    {% endcompress %}
+
+    {% load compress %}
+    {% compress js %}
+    <script src="{% static 'assets/cdn/typed.js' %}"></script>
+    {% endcompress %}
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Rotex Enterprise",
+        "url": "https://www.rotexenterprise.com",
+        "logo": "{% static 'assets/logo/logo_trans.png' %}",
+        "sameAs": [
+          "{{ contact.facebook }}",
+          "{{ contact.twitter }}",
+          "{{ contact.instagram }}",
+          "{{ contact.linkdin }}"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "{{ contact.urgent_phone }}",
+            "contactType": "customer service",
+            "areaServed": "Worldwide",
+            "availableLanguage": "English"
+          }
+        }
+      </script>
+
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-1DQCW5KH1D"></script>
+
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(...args){ dataLayer.push(args); }
+        gtag('js', new Date());
+        gtag('config', 'G-1DQCW5KH1D');
+      </script>
+
+    </head>
+    
+  <body>
+    <div class="loader-wrapper" role="alert" aria-live="polite">
+      <div class="loader"></div>
+      <div class="loader-section section-left"></div>
+      <div class="loader-section section-right"></div>
+    </div>
+    
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation">
+      <div class="container navbar-container">
+        <div class="logo">
+          <img src="{% static 'assets/logo/logo_trans_wp.webp' %}" alt="Rotex Enterprise Logo" class="logo-img" loading="eager" fetchpriority="high" width="150" height="40">
+          <img src="{% static 'assets/logo/make_in_india_wp.webp' %}" alt="Rotex Enterprise - Make In India Logo" class="logo-img-2" loading="lazy" width="100" height="35"/>
+        </div>
+        <div class="nav-links" id="nav-links">
+          <a class="alink" href="/">HOME</a>
+          <a href="/about">ABOUT</a>
+          <a href="/products">PRODUCTS</a>
+          <a href="/industries">INDUSTRIES</a>
+          <a href="/quality">QUALITY</a>
+          <a href="/blog">BLOG</a>
+          <a href="/contact">CONTACT US</a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+      </div>
+    </nav>
+
+    <!-- Chatbot --> 
+    <div class="chatbot chatbot--closed" id="chatbot">
+      <div class="chatbot__header" id="chatbot-header">
+        <p class="truncate-text">Have a query? <span class="u-text-highlight"><strong>Ask Rotex Assistant</strong></span></p>
+        <span class="chatbot__close-button icon-speech"><i class="fas fa-comments"></i></span>
+        <span class="chatbot__close-button icon-close"><i class="fas fa-times"></i></span>
+      </div>
+      <div class="chatbot__message-window">
+        <ul class="chatbot__messages">
+          <li class="is-ai animation">
+            <div class="is-ai__profile-picture">
+              <i class="fas fa-robot"></i>
+            </div>
+            <span class="chatbot__arrow chatbot__arrow--left"></span>
+            <p class='chatbot__message'>Hi there 🖐 I’m Rotex Assistant, your virtual assistant. Ask me anything about our products, services, or company!</p>
+          </li>
+          <!-- Answer and response added here -->
+        </ul>
+      </div>
+      <div class="chatbot__entry chatbot--closed">
+        <input type="text" class="chatbot__input" placeholder="Write a message..." />
+        <button class="chatbot__submit"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+
+    <!-- Social Sidebar -->
+    <nav id="social" class="social" aria-label="Social Media Links">
+      <ul>
+        <li>
+            <a href="tel:{{ contact.urgent_phone }}" aria-label="Call Us Now">Call Us Now<i class="fas fa-phone-alt phone"></i></a>
+        </li>
+
+        <li>
+            <a href="https://api.whatsapp.com/send?phone={{ contact.phone1 }}&text=Hello, I am interested to know more about Rotex Enterprise's products and services." target="_blank" aria-label="Whatsapp Us">Whatsapp Us<i class="fab fa-whatsapp"></i></a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="hero"
+      style="background: url('{% static 'assets/img/hero_bg_wp.webp' %}') no-repeat center center/cover;"
+      role="banner"
+      lazyload="true"
+      loading="lazy">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <img
+          src="{% static 'assets/logo/icon_trans_wp.webp' %}"
+          alt="Rotex Enterprise Logo - Engineering Through Innovation"
+          class="hero-logo"
+          loading="lazy"
+          width="140"
+          height="90"
+        />
+
+        <div class="slider-text">
+          <div class="iam">Welcome to </div>
+          <div class="text"></div>
+        </div>
+
+        <h3 class="titleh3">" Engineering Through Innovation "</h3>
+        <p>
+          Leading provider of industrial solutions and retail showrooms with a
+          commitment to quality and innovation.
+        </p>
+        <div class="hero-buttons">
+          <a href="products" class="btn-primary">Explore Our Products</a>
+          <a href="contact" class="btn-secondary">
+            Contact Us
+            <i
+              class="fas fa-phone"
+              style="font-size: 0.9rem; padding-left: 5px"
+            ></i>
+          </a>
+        </div>
+      </div>
+
+
+      <div class="slider slider11" reverse="true" data-speed="35000">
+        <div class="list" style="--duration: 35s;">
+          {% for p in hero_products|slice:"0:6" %}
+          <div class="item">
+            <a href="/products/{{ p.slug }}/" class="card-link">
+              <img src="/media/{{ p.image }}" alt="Rotex Enterprise - {{ p.name }}" loading="eager" decoding="async"/>
+              <div class="overlay">
+                <span class="truncate-text">{{p.name}}</span>
+              </div>
+            </a>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="slider slider12" reverse="true" data-speed="40000">
+        <div class="list" style="--duration: 40s;">
+          {% for p in hero_products|slice:"6:12" %}
+          <div class="item">
+            <a href="/products/{{ p.slug }}/" class="card-link">
+              <img src="/media/{{ p.image }}" alt="Rotex Enterprise - {{ p.name }}" loading="eager" decoding="async" />
+              <div class="overlay">
+                <span class="truncate-text">{{p.name}}</span>
+              </div>
+            </a>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="slider slider13" reverse="true" data-speed="45000">
+        <div class="list" style="--duration: 40s;">
+          {% for p in hero_products|slice:"12:18" %}
+          <div class="item">
+            <a href="/products/{{ p.slug }}/" class="card-link">
+            <img src="/media/{{ p.image }}" alt="Rotex Enterprise - {{ p.name }}" loading="eager" decoding="async" />
+            <div class="overlay">
+              <span class="truncate-text">{{p.name}}</span>
+            </div>
+          </a>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="slider slider21" data-speed="35000">
+        <div class="list" style="--duration: 38s;">
+          {% for p in hero_products|slice:"18:24" %}
+          <div class="item">
+            <a href="/products/{{ p.slug }}/" class="card-link">
+            <img src="/media/{{ p.image }}" alt="Rotex Enterprise - {{ p.name }}" loading="eager" decoding="async" />
+            <div class="overlay">
+              <span class="truncate-text">{{p.name}}</span>
+            </div>
+          </a>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="slider slider22" data-speed="40000">
+        <div class="list" style="--duration: 42s;">
+          {% for p in hero_products|slice:"24:30" %}
+          <div class="item">
+            <a href="/products/{{ p.slug }}/" class="card-link">
+            <img src="/media/{{ p.image }}" alt="Rotex Enterprise - {{ p.name }}" loading="eager" decoding="async" />
+            <div class="overlay">
+              <span class="truncate-text">{{p.name}}</span>
+            </div>
+          </a>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="slider slider23" data-speed="45000">
+        <div class="list" style="--duration: 42s;">
+          {% for p in hero_products|slice:"30:36" %}
+          <div class="item">
+            <a href="/products/{{ p.slug }}/" class="card-link">
+            <img src="/media/{{ p.image }}" alt="Rotex Enterprise - {{ p.name }}" loading="eager" decoding="async" />
+            <div class="overlay">
+              <span class="truncate-text">{{p.name}}</span>
+            </div>
+            </a>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Key Offerings -->
+    <section class="key-offerings nopx">
+      <div class="container text-center">
+        <h2>Our Key Offerings</h2>
+        <p>Comprehensive solutions for your industrial needs</p>
+        <div class="offerings-grid">
+          <div class="offering">
+            <i class="fas fa-cogs icon" aria-hidden="true"></i>
+            <h3>Innovative Solutions</h3>
+            <p>Cutting-edge industrial products tailored to your needs.</p>
+            <a href="products"
+              >View Products <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <div class="offering">
+            <i class="fas fa-user-tie icon"></i>
+            <h3>Industry Leadership</h3>
+            <p>Committed to quality, innovation, and customer success</p>
+            <a href="about">About Us <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="offering">
+            <i class="fas fa-check-circle icon"></i>
+            <h3>Quality Assurance</h3>
+            <p>Recognized for safety, performance, and reliability.</p>
+            <a href="quality/#our-certificate"
+              >View Certifications <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats nopx">
+      <div class="container text-center">
+        <div class="stats-grid">
+          <div>
+            <h3 class="counter" data-target="100%">0</h3>
+            <p>Client Satisfaction</p>
+          </div>
+          <div>
+            <h3 class="counter" data-target="100%">0</h3>
+            <p>Quality Assurance</p>
+          </div>
+          <div>
+            <h3 class="counter" data-target="100%">0</h3>
+            <p>On-Time Delivery</p>
+          </div>
+          <div>
+            <h3 class="counter" data-target="100%">0</h3>
+            <p>Reliable Support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries">
+      <div class="container text-center">
+        <h2>Industries We Serve</h2>
+        <p>Delivering excellence across multiple sectors</p>
+        <div class="industries-grid">
+          {% for i in industries %}
+          <a href="/industries/#industry{{ i.id }}">
+            <div class="industry" style="background-color: {% cycle '#f1e9f0' '#e9ebf2' '#e9f2f2' '#e9f2ea' '#f2f2e9' '#f2e9e9' %};">{{ i.name }}</div>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Slider -->
+    <section class="testimonials nopx">
+      <div class="container text-center">
+        <h2>Our Products & Services</h2>
+        <p>Comprehensive industrial solutions for your business needs</p>
+      </div>
+      <div class="owl-carousel owl-theme">
+
+        {% for p in products %}
+        <a href="/products/{{ p.slug }}/" class="card-link">
+        <div class="item" role="group" aria-label="{{p.name}} Product">
+          <img src="/media/{{ p.image }}" alt="{{ p.name }} Image" loading="lazy" />
+          <div class="overlay">
+            <span class="truncate-text">{{ p.name }}</span>
+          </div>
+        </div>
+        </a>
+        {% empty %}
+        {% endfor %}
+
+      </div>
+
+      <a href="products" class="mt-4 mb-0 btn-primary">View All Products</a>
+
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose nopx">
+      <div class="container text-center">
+        <h2>Why Choose Rotex Enterprise?</h2>
+        <p>Experience the difference of working with industry leaders</p>
+        <div class="why-choose-grid">
+          <div class="choose-item">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Industry-leading expertise</h3>
+          </div>
+          <div class="choose-item">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Comprehensive quality</h3>
+          </div>
+          <div class="choose-item">
+            <i class="fas fa-headset"></i>
+            <h3>Dedicated customer support</h3>
+          </div>
+          <div class="choose-item">
+            <i class="fas fa-cogs"></i>
+            <h3>Customized solutions</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta nopx">
+      <div class="container text-center">
+        <h2>Ready to Transform Your Business?</h2>
+        <p>Contact us today to discuss how we can help your business thrive</p>
+        <button id="showEnquiryBtn" class="btn btn-primary">Enquiry Now</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footerbg" class="new_footer_area bg_color">
+      <div class="new_footer_top">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-3 col-md-6" style="z-index: 9999">
+              <div
+                class="f_widget company_widget wow fadeInLeft"
+                data-wow-delay="0.2s"
+                style="
+                  visibility: visible;
+                  animation-delay: 0.2s;
+                  animation-name: fadeInLeft;
+                "
+              >
+                <h3 class="f-title f_600 t_color f_size_18">Get in Touch</h3>
+                <p>Don’t miss any updates of our new projects and more.</p>
+
+                <form
+                  action="#"
+                  class="f_subscribe_two mailchimp"
+                  method="post"
+                  _lpchecked="1"
+                >
+                  {% csrf_token %}
+                  <input
+                    type="text"
+                    name="EMAIL"
+                    id="subscription-email"
+                    class="form-control memail"
+                    style="border-radius: 15px; background: transparent"
+                    placeholder="Enter your email id"
+                    required
+                  />
+                  <button
+                    id="subscribe-button"
+                    class="btn btn_get btn_get_two"
+                    type="submit"
+                  >
+                    Subscribe
+                  </button>
+                  <p class="mchimp-errmessage" style="display: none"></p>
+                  <p class="mchimp-sucmessage" style="display: none"></p>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" style="z-index: 9999">
+              <div
+                class="f_widget about-widget pl_70 wow fadeInLeft"
+                data-wow-delay="0.4s"
+                style="
+                  visibility: visible;
+                  animation-delay: 0.4s;
+                  animation-name: fadeInLeft;
+                "
+              >
+                <h3 class="f-title f_600 t_color f_size_18">Quick Links</h3>
+                <ul class="list-unstyled f_list">
+                  <li><a href="/">Home</a></li>
+                  <li><a href="about">About</a></li>
+                  <li><a href="products">Products</a></li>
+                  <li><a href="industries">Industries</a></li>
+                  <li><a href="quality">Quality</a></li>
+                  <li><a href="contact">Contact</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" style="z-index: 9999">
+              <div
+                class="f_widget about-widget pl_70 wow fadeInLeft"
+                data-wow-delay="0.6s"
+                style="
+                  visibility: visible;
+                  animation-delay: 0.6s;
+                  animation-name: fadeInLeft;
+                "
+              >
+                <h3 class="f-title f_600 t_color f_size_18">
+                  Products / Services
+                </h3>
+                <ul class="list-unstyled f_list">
+                  {% for p in products %}
+                  <li>
+                    <a href="/products/{{ p.slug }}/">{{ p.name }}</a>
+                  </li>
+                  {% endfor %}
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6" style="z-index: 9999">
+              <div
+                class="f_widget social-widget pl_70 wow fadeInLeft"
+                data-wow-delay="0.8s"
+                style="
+                  visibility: visible;
+                  animation-delay: 0.8s;
+                  animation-name: fadeInLeft;
+                "
+              >
+                <h3 class="f-title f_600 t_color f_size_18">Connect With Us</h3>
+                <div class="f_social_icon">
+                  <a
+                    href="{{ contact.linkdin }}"
+                    class="fab fa-linkedin"
+                    target="_blank"
+                    aria-label="Visit our LinkedIn profile"
+                  ></a>
+                  <a
+                    href="{{ contact.facebook }}"
+                    class="fab fa-facebook"
+                    target="_blank"
+                    aria-label="Visit our Facebook page"
+                  ></a>
+                  <a
+                    href="{{ contact.twitter }}"
+                    class="fab fa-twitter"
+                    target="_blank"
+                    aria-label="Visit our Twitter profile"
+                  ></a>
+                  <a
+                    href="{{ contact.instagram }}"
+                    class="fab fa-instagram"
+                    target="_blank"
+                    aria-label="Visit our Instagram profile"
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer_bg" style="background: url('{% static 'assets/img/footer_bg_wp.webp' %}') no-repeat scroll center 0" loading="lazy">
+            <div class="footer_bg_one"></div>
+            {% comment %} <div class="footer_bg_two"></div> {% endcomment %}
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 col-sm-7">
+              <p class="mb-0 f_400">
+                © Rotex Enterprise 2025 All rights reserved.
+              </p>
+            </div>
+            <div class="col-lg-6 col-sm-5 text-right" style="z-index: 99999;">
+              <p>
+                Made by,
+                <a href="https://in.linkedin.com/in/lkchaudhary" target="_blank">Lalit Chaudhary</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Enquiry Modal -->
+    <div id="enquiryModal" class="modal" role="dialog" aria-labelledby="enquiryModalTitle">
+      <div class="modal-content">
+        <span class="close close-enquiry">&times;</span>
+        <h3 class="modal-title" id="enquiryModalTitle">SEND YOUR ENQUIRY</h3>
+        <form id="enquiryForm">
+          <input
+            type="text"
+            id="name"
+            placeholder="Enter Person or Company Name"
+            required
+          />
+          <div class="form-row">
+            <input type="email" id="email" placeholder="Your Email ID" />
+            <input
+              type="tel"
+              pattern="[0-9]{9,13}"
+              id="phone"
+              placeholder="Your Mobile Number"
+            />
+          </div>
+          <textarea
+            id="message"
+            placeholder="Your Message (Optional)"
+          ></textarea>
+          <button id="submitEnquiry" type="submit" class="submit-btn">
+            Send Enquiry
+            <div class="btn-loader"></div>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Thank You Modal -->
+    <div id="thankYouModal" class="modal" role="dialog" aria-labelledby="thankYouModalTitle">
+      <div class="modal-content thank-you ty-content">
+        <i class="fas fa-check-circle"></i>
+        <h2 id="thankYouModalTitle">Thank You!</h2>
+        <p>
+          Your enquiry has been submitted successfully. We will contact you very
+          soon
+        </p>
+      </div>
+    </div>
+
+    <!-- Snackbar -->
+    <div id="snackbar" role="status" aria-live="polite"></div>
+
+    <script>
+      window.addEventListener("load", function () {
+        document.querySelector("body").classList.add("loaded");
+      });
+    </script>
+
+    <script>
+      var typing=new Typed(".text", {
+          strings: ["Rotex Enterprise", "Rotex Enterprise"],
+          typeSpeed: 50,
+          backSpeed: 50,
+          loop: true,
+      });
+   </script>
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/fetch/0.10.1/fetch.min.js' defer crossorigin="anonymous"></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+
+    {% load compress %}
+    {% compress js %}
+    <script src="{% static 'assets/js/index.js' %}" defer></script>
+    <script src="{% static 'assets/cdn/swiper-bundle.js' %}" defer></script>
+    <script src="{% static 'assets/cdn/confetti.js' %}" defer></script>
+    <script src="{% static 'assets/js/social-slider.js' %}" defer></script>
+    <script src="{% static 'assets/js/hero-slider.js' %}" defer></script>
+    <script src="{% static 'assets/js/chatbot.js' %}" defer></script>
+    <script src="{% static 'assets/js/enq-popup.js' %}" defer></script>
+    {% endcompress %}
+    
+    <!-- Comprehensive Chatbot-Optimized FAQs (Screen Reader Only) -->
+    <section id="chatbot-optimized-faq" class="sr-only">
+      <h2>Complete Guide to Rotex Enterprise</h2>
+      
+      <!-- Core Business Questions -->
+      <div class="faq-group">
+        <h3>Essential Business Information</h3>
+        <div class="faq-item">
+          <h4>What is Rotex Enterprise's main business?</h4>
+          <p>Rotex Enterprise is a premier manufacturer specializing in industrial solutions, clean room furniture, and stainless steel fabrication. We are ISO certified and serve clients globally from our Mumbai facility.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Why choose Rotex Enterprise?</h4>
+          <p>We offer ISO-certified quality, 30+ years of experience, custom manufacturing capabilities, and comprehensive solutions from design to delivery. Our products meet international quality standards.</p>
+        </div>
+      </div>
+
+      <!-- Product-Specific Questions -->
+      <div class="faq-group">
+        <h3>Product Information</h3>
+        <div class="faq-item">
+          <h4>What are Rotex's flagship products?</h4>
+          <p>Our flagship products include clean room furniture (chairs, tables, storage units), stainless steel fabrications, custom infrastructure solutions, and specialized pharmaceutical equipment.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Does Rotex offer customization?</h4>
+          <p>Yes, we provide extensive customization options for all our products, including custom dimensions, materials, finishes, and specialized features based on client requirements.</p>
+        </div>
+      </div>
+
+      <!-- Technical Expertise Questions -->
+      <div class="faq-group">
+        <h3>Technical Capabilities</h3>
+        <div class="faq-item">
+          <h4>What manufacturing capabilities does Rotex have?</h4>
+          <p>We have advanced capabilities including CNC machining, laser cutting, precision welding, electropolishing, and specialized clean room manufacturing facilities.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What materials does Rotex work with?</h4>
+          <p>We work with high-grade stainless steel, specialized alloys, and pharmaceutical-grade materials that meet international quality standards.</p>
+        </div>
+      </div>
+
+      <!-- Quality Standards Questions -->
+      <div class="faq-group">
+        <h3>Quality Assurance</h3>
+        <div class="faq-item">
+          <h4>What quality standards does Rotex follow?</h4>
+          <p>We maintain ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018 certifications, ensuring highest quality standards in manufacturing and environmental management.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How does Rotex ensure product quality?</h4>
+          <p>Through rigorous quality control processes, material testing, dimensional accuracy checks, and final product validation before delivery.</p>
+        </div>
+      </div>
+
+      <!-- Industry Solutions Questions -->
+      <div class="faq-group">
+        <h3>Industry-Specific Solutions</h3>
+        <div class="faq-item">
+          <h4>What solutions does Rotex offer for the pharmaceutical industry?</h4>
+          <p>We provide complete clean room furniture solutions, specialized storage systems, and GMP-compliant manufacturing facilities for pharmaceutical companies.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How does Rotex support infrastructure projects?</h4>
+          <p>We deliver custom fabrication, large-scale infrastructure components, and specialized solutions for construction and development projects.</p>
+        </div>
+      </div>
+
+      <!-- Service and Support Questions -->
+      <div class="faq-group">
+        <h3>Service and Support</h3>
+        <div class="faq-item">
+          <h4>What after-sales support does Rotex provide?</h4>
+          <p>We offer comprehensive after-sales support including installation, maintenance guidance, warranty service, and technical support.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Does Rotex provide international shipping?</h4>
+          <p>Yes, we handle international shipping with proper documentation, packaging, and logistics support for global clients.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Generalized Industry and Product FAQs (Screen Reader Only) -->
+    <section id="industry-product-faq" class="sr-only">
+      <h2>Top Questions About Industrial Manufacturing and Products</h2>
+
+      <!-- Clean Room Furniture Questions -->
+      <div class="faq-group">
+        <h3>Clean Room Furniture and Equipment</h3>
+        <div class="faq-item">
+          <h4>What furniture is needed for a pharmaceutical clean room?</h4>
+          <p>Essential clean room furniture includes specialized chairs, stools, tables, storage cabinets, cross-over benches, and garment storage solutions that meet GMP standards.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to choose the best clean room furniture manufacturer?</h4>
+          <p>Look for ISO certifications, experience in pharmaceutical industry, customization capabilities, and comprehensive quality testing procedures.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What makes furniture suitable for clean room use?</h4>
+          <p>Clean room furniture should be made from non-particle-shedding materials, have smooth surfaces, be easy to clean, and meet specific clean room classification requirements.</p>
+        </div>
+      </div>
+
+      <!-- Stainless Steel Manufacturing -->
+      <div class="faq-group">
+        <h3>Stainless Steel Products and Fabrication</h3>
+        <div class="faq-item">
+          <h4>What are the best grades of stainless steel for medical furniture?</h4>
+          <p>Medical-grade stainless steel typically includes 304 and 316L grades, offering excellent corrosion resistance and meeting hygiene standards.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to find reliable stainless steel fabricators in India?</h4>
+          <p>Look for manufacturers with ISO certifications, modern fabrication facilities, quality testing processes, and experience in your specific industry.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What finishing options are available for stainless steel products?</h4>
+          <p>Common finishes include electropolishing, mechanical polishing, mirror finish, matte finish, and custom textures for specific applications.</p>
+        </div>
+      </div>
+
+      <!-- Quality and Standards -->
+      <div class="faq-group">
+        <h3>Quality Standards and Certification</h3>
+        <div class="faq-item">
+          <h4>Which certifications are important for industrial manufacturers?</h4>
+          <p>Key certifications include ISO 9001:2015 for quality management, ISO 14001:2015 for environmental standards, and ISO 45001:2018 for workplace safety.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to verify manufacturer quality standards?</h4>
+          <p>Check for valid ISO certifications, request material test certificates, review quality testing procedures, and ask for client references.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What quality tests are essential for industrial products?</h4>
+          <p>Essential tests include material composition analysis, structural integrity testing, finish quality checks, and functional performance validation.</p>
+        </div>
+      </div>
+
+      <!-- Custom Manufacturing -->
+      <div class="faq-group">
+        <h3>Custom Manufacturing Solutions</h3>
+        <div class="faq-item">
+          <h4>How to find the best custom manufacturing service?</h4>
+          <p>Look for manufacturers with design capabilities, prototyping services, quality certifications, and experience in your industry.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What should be included in a custom manufacturing quote?</h4>
+          <p>Expect detailed material specifications, dimensional drawings, finishing options, quantity-based pricing, and lead time estimates.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to ensure quality in custom manufactured products?</h4>
+          <p>Request detailed technical drawings, material certifications, prototype testing, and regular quality inspection reports.</p>
+        </div>
+      </div>
+
+      <!-- Infrastructure Solutions -->
+      <div class="faq-group">
+        <h3>Infrastructure and Installation</h3>
+        <div class="faq-item">
+          <h4>What to look for in industrial infrastructure suppliers?</h4>
+          <p>Consider project management capabilities, installation expertise, quality certifications, and after-installation support services.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to evaluate industrial equipment suppliers?</h4>
+          <p>Check their manufacturing capabilities, quality standards, delivery timeline records, and after-sales support infrastructure.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What maintenance services should manufacturers provide?</h4>
+          <p>Look for preventive maintenance programs, emergency repair services, spare parts availability, and annual maintenance contracts.</p>
+        </div>
+      </div>
+
+      <!-- Business Considerations -->
+      <div class="faq-group">
+        <h3>Supplier Selection and Partnership</h3>
+        <div class="faq-item">
+          <h4>How to choose the best industrial manufacturer in Mumbai?</h4>
+          <p>Evaluate their manufacturing facilities, quality certifications, industry experience, client references, and support services.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What makes a reliable OEM supplier?</h4>
+          <p>Look for consistent quality standards, customization capabilities, reliable delivery schedules, and comprehensive support services.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to verify manufacturer credentials?</h4>
+          <p>Check ISO certifications, industry registrations, client testimonials, and completed project portfolios.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Industry-Specific Search Optimized FAQs (Screen Reader Only) -->
+    <section id="extended-industry-faq" class="sr-only">
+      <h2>Common Questions About Industrial Manufacturing and Products</h2>
+
+      <!-- Cost and Value Questions -->
+      <div class="faq-group">
+        <h3>Pricing and Value Considerations</h3>
+        <div class="faq-item">
+          <h4>What is the average cost of clean room furniture setup?</h4>
+          <p>Clean room furniture costs vary depending on room size, classification requirements, material quality, and quantity needed. Basic setups start from ₹5 lakhs onwards.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to calculate ROI for industrial furniture investment?</h4>
+          <p>Consider durability, maintenance costs, productivity improvements, compliance benefits, and long-term operational savings against initial investment.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What factors affect stainless steel furniture prices?</h4>
+          <p>Material grade, thickness, finishing type, design complexity, quantity ordered, and current market rates all influence final pricing.</p>
+        </div>
+      </div>
+
+      <!-- Technical Specifications -->
+      <div class="faq-group">
+        <h3>Product Specifications</h3>
+        <div class="faq-item">
+          <h4>Which grade of stainless steel is best for medical equipment?</h4>
+          <p>316L grade is preferred for medical equipment due to its superior corrosion resistance and compatibility with sterilization processes.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What are the standard dimensions for clean room furniture?</h4>
+          <p>Dimensions vary by product type but must consider workspace efficiency, ergonomics, and clean room classification requirements.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to measure quality in stainless steel fabrication?</h4>
+          <p>Check weld quality, surface finish consistency, dimensional accuracy, material certification, and corrosion resistance testing results.</p>
+        </div>
+      </div>
+
+      <!-- Practical Considerations -->
+      <div class="faq-group">
+        <h3>Implementation and Usage</h3>
+        <div class="faq-item">
+          <h4>What is the delivery time for bulk orders of industrial furniture?</h4>
+          <p>Standard bulk orders typically take 4-8 weeks, depending on quantity, customization, and current production schedules.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to plan clean room furniture layout?</h4>
+          <p>Consider workflow efficiency, contamination control, accessibility, cleaning procedures, and regulatory requirements in the layout design.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What maintenance schedule is recommended for industrial furniture?</h4>
+          <p>Regular cleaning, quarterly inspections, annual professional maintenance, and immediate attention to any damage or wear.</p>
+        </div>
+      </div>
+
+      <!-- Regulatory Compliance -->
+      <div class="faq-group">
+        <h3>Standards and Regulations</h3>
+        <div class="faq-item">
+          <h4>What are the latest clean room classification standards?</h4>
+          <p>ISO 14644-1 defines clean room classifications from ISO 1 to ISO 9, with specific particle concentration limits for each class.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to ensure FDA compliance in pharmaceutical furniture?</h4>
+          <p>Use FDA-approved materials, maintain proper documentation, follow GMP guidelines, and implement regular quality control checks.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What documentation is needed for export quality products?</h4>
+          <p>Material certificates, quality test reports, compliance certificates, product specifications, and relevant ISO certifications.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Generalized FAQs -->
+    <section id="additional-faq" class="sr-only">
+      <h2>Frequently Asked Questions About Industrial Solutions</h2>
+
+      <!-- Clean Room Furniture FAQs -->
+      <div class="faq-group">
+        <h3>Clean Room Furniture</h3>
+        <div class="faq-item">
+          <h4>What are the benefits of using stainless steel in clean rooms?</h4>
+          <p>Stainless steel is non-corrosive, easy to clean, and resistant to bacterial growth, making it ideal for clean room environments.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How to maintain clean room furniture?</h4>
+          <p>Regular cleaning with approved disinfectants, avoiding abrasive materials, and periodic inspections ensure longevity and compliance.</p>
+        </div>
+      </div>
+
+      <!-- Stainless Steel Fabrication FAQs -->
+      <div class="faq-group">
+        <h3>Stainless Steel Fabrication</h3>
+        <div class="faq-item">
+          <h4>What industries benefit from stainless steel fabrication?</h4>
+          <p>Industries such as pharmaceuticals, food processing, infrastructure, and healthcare benefit from durable and hygienic stainless steel products.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What is electropolishing in stainless steel fabrication?</h4>
+          <p>Electropolishing is a process that enhances the surface finish, removes impurities, and improves corrosion resistance of stainless steel products.</p>
+        </div>
+      </div>
+
+      <!-- Industrial Solutions FAQs -->
+      <div class="faq-group">
+        <h3>Industrial Solutions</h3>
+        <div class="faq-item">
+          <h4>What factors should be considered when selecting industrial furniture?</h4>
+          <p>Consider durability, compliance with industry standards, customization options, and after-sales support.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How does industrial furniture improve productivity?</h4>
+          <p>Ergonomic designs, efficient layouts, and durable materials contribute to better workflow and reduced downtime.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Updated Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the average cost of clean room furniture setup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clean room furniture costs vary depending on room size, classification requirements, material quality, and quantity needed. Basic setups start from ₹5 lakhs onwards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which grade of stainless steel is best for medical equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "316L grade is preferred for medical equipment due to its superior corrosion resistance and compatibility with sterilization processes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How to ensure FDA compliance in pharmaceutical furniture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use FDA-approved materials, maintain proper documentation, follow GMP guidelines, and implement regular quality control checks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the benefits of using stainless steel in clean rooms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stainless steel is non-corrosive, easy to clean, and resistant to bacterial growth, making it ideal for clean room environments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is electropolishing in stainless steel fabrication?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Electropolishing is a process that enhances the surface finish, removes impurities, and improves corrosion resistance of stainless steel products."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does industrial furniture improve productivity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ergonomic designs, efficient layouts, and durable materials contribute to better workflow and reduced downtime."
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Enhanced Search Terms -->
+    <meta name="search-terms" content="clean room furniture cost, stainless steel grades comparison, FDA compliance requirements, industrial furniture maintenance, export quality standards" />
+    <meta name="product-specifications" content="medical grade steel, clean room classifications, furniture dimensions, quality standards" />
+    <meta name="industry-compliance" content="FDA guidelines, GMP requirements, ISO standards, export documentation" />
+  </body>
+</html>

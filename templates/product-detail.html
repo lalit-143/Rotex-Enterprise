@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Rotex Enterprise - {{ product.name }}</title>
+
+    {% load static %}
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Explore Rotex Enterprise's wide range of industrial products and services, including Display Racks, Railing Systems, and more."
+    />
+    <meta
+      name="keywords"
+      content="Rotex Enterprise, industrial products, Display Racks, Railing Systems, Pharma Furniture, Lab Furniture, Barricades"
+    />
+    <meta name="author" content="Rotex Enterprise" />
+    <meta property="og:title" content="Rotex Enterprise - Products" />
+    <meta
+      property="og:description"
+      content="Your trusted partner for industrial products and services."
+    />
+    <meta
+      property="og:image"
+      content="{% static 'assets/logo/logo_trans.png' %}"
+    />
+    <meta
+      property="og:url"
+      content="https://www.rotexenterprise.com/products"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rotex Enterprise - Products" />
+    <meta
+      name="twitter:description"
+      content="Explore our wide range of industrial products and services."
+    />
+    <meta
+      name="twitter:image"
+      content="{% static 'assets/logo/logo_trans.png' %}"
+    />
+
+    <!-- Canonical Link -->
+    <link rel="canonical" href="https://www.rotexenterprise.com/products" />
+
+    <!-- Preconnect for external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+
+    <!-- Critical CSS -->
+    <link rel="stylesheet" href="{% static 'assets/css/preloadar.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/product.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/navbar.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/quote.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/mytailwind.css' %}" />
+
+    <!-- Fonts and Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="{% static 'assets/favicon/favicon-96x96.png' %}"
+      sizes="96x96"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="{% static 'assets/favicon/favicon.svg' %}"
+    />
+    <link
+      rel="shortcut icon"
+      href="{% static 'assets/favicon/favicon.ico' %}"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="{% static 'assets/favicon/apple-touch-icon.png' %}"
+    />
+    <link
+      rel="manifest"
+      href="{% static 'assets/favicon/site.webmanifest' %}"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Rotex Enterprise - Products",
+        "description": "Explore Rotex Enterprise's wide range of industrial products and services, including Display Racks, Railing Systems, and more.",
+        "url": "https://www.rotexenterprise.com/products/{{ product.slug }}/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Rotex Enterprise",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "{% static 'assets/logo/logo_trans.png' %}"
+          }
+        },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.rotexenterprise.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Products",
+              "item": "https://www.rotexenterprise.com/products/{{ product.slug }}/"
+            }
+          ]
+        }
+      }
+    </script>
+
+  </head>
+
+  <body>
+    <div class="loader-wrapper" role="alert" aria-live="polite">
+      <div class="loader"></div>
+      <div class="loader-section section-left"></div>
+      <div class="loader-section section-right"></div>
+    </div>
+
+    <span id="ProductID" class="sr-only">{{ product.id }}</span>
+
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="navbar-container">
+        <div class="logo">
+          <img src="{% static 'assets/logo/logo_trans.png' %}" alt="Rotex Enterprise Logo" class="logo-img" loading="lazy">
+          <img src="{% static 'assets/logo/make_in_india.png' %}" alt="Rotex Enterprise - Make In India Logo" class="logo-img-2" loading="lazy"/>
+        </div>
+        <div class="nav-links" id="nav-links">
+          <a href="/" aria-label="Home">HOME</a>
+          <a href="/about" aria-label="About Us">ABOUT</a>
+          <a class="alink" href="/products" aria-label="Products">PRODUCTS</a>
+          <a href="/industries" aria-label="Industries">INDUSTRIES</a>
+          <a href="/quality" aria-label="Quality">QUALITY</a>
+          <a href="/blog" aria-label="Blog">BLOG</a>
+          <a href="/contact" aria-label="Contact Us">CONTACT US</a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+          ☰
+        </button>
+      </div>
+    </nav>
+
+    <!-- Social Sidebar -->
+    <nav class="social" aria-label="Social Links">
+      <ul>
+        <li>
+          <a href="tel:{{ contact.urgent_phone }}" aria-label="Call Us Now"
+            >Call Us Now<i class="fas fa-phone-alt phone"></i
+          ></a>
+        </li>
+
+        <li>
+          <a
+            href="https://api.whatsapp.com/send?phone={{ contact.phone1 }}&text=Hello, I am interested to know more about Rotex Enterprise's products and services."
+            target="_blank"
+            aria-label="Whatsapp Us"
+            >Whatsapp Us<i class="fab fa-whatsapp"></i
+          ></a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" role="banner">
+      <h1 class="hero-title">Products &amp; Services</h1>
+      <p class="hero-subtitle">
+        Your trusted partner for industrial products and services
+      </p>
+      <div class="hero-buttons">
+        <button
+          class="btn-secondary"
+          onclick="smoothScrollTo('our-services', 2000);"
+          aria-label="Scroll to Our Services"
+        >
+          Our Services
+        </button>
+      </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section
+      id="our-services"
+      class="section"
+      aria-labelledby="services-section-title"
+    >
+      <h2
+        id="services-section-title"
+        class="text-3xl font-bold text-center mb-8 fade-in"
+      >
+        Our Services
+      </h2>
+      <p class="text-gray-600 text-center mb-12 fade-in">
+        Comprehensive support for your business
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="service-card fade-in">
+          <i class="fas fa-tools service-icon"></i>
+          <h3 class="service-title">Installation &amp; Setup</h3>
+          <p class="service-text">
+            Professional installation and configuration of all equipment.
+          </p>
+        </div>
+        <div class="service-card fade-in">
+          <i class="fas fa-cogs service-icon"></i>
+          <h3 class="service-title">Maintenance Services</h3>
+          <p class="service-text">
+            Regular maintenance and support to ensure optimal performance.
+          </p>
+        </div>
+        <div class="service-card fade-in">
+          <i class="fas fa-headset service-icon"></i>
+          <h3 class="service-title">Technical Support</h3>
+          <p class="service-text">
+            24/7 technical assistance and problem resolution.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Documentation Section -->
+    <section
+      class="download-section"
+      aria-labelledby="documentation-section-title"
+    >
+      <h2 id="documentation-section-title" class="text-2xl font-bold mb-4">
+        Product Documentation
+      </h2>
+      <p class="text-gray-600 mb-8">
+        Download our complete product catalog and technical specifications
+      </p>
+      <a class="download-button" href="#" aria-label="Download Product Catalog">
+        <i class="fas fa-download download-icon"></i>
+        Download Product Catalog
+      </a>
+    </section>
+
+    <!-- Modal Backdrop -->
+    <div
+      style="z-index: 99999"
+      class="fixed inset-0 bg-black bg-opacity-60 backdrop flex items-center justify-center z-50 p-3 sm:p-4 md:p-5 animate-fadeIn"
+      id="productModal"
+    >
+      <!-- Modal Container -->
+      <div
+        class="modal-container bg-white rounded-2xl overflow-hidden shadow-2xl w-full max-w-4xl mx-auto animate-scaleIn"
+      >
+        <!-- Modal Wrapper to ensure header and footer stay visible -->
+        <div class="modal-wrapper">
+          <!-- Modal Header - Fixed at top -->
+          <div
+            class="p-1 md:p-2 border-b bg-gradient-to-r from-blue-50 to-indigo-50 flex justify-between items-center z-10 animate-slideIn"
+          >
+            <div class="flex items-center space-x-3">
+              <h2
+                id="modalProductTitle"
+                class="ml-3 text-base sm:text-lg md:text-xl lg:text-2xl font-bold text-gray-800"
+              >
+                {% if city %}
+                {{ product.name }} In {{ city.name }}
+                {% else %}
+                {{ product.name }}
+                {% endif %}
+              </h2>
+            </div>
+            <button
+              class="text-gray-500 hover:text-gray-800 hover:bg-gray-200 p-2 rounded-full transition duration-300 focus:outline-none hover-lift"
+              id="closeModal"
+              aria-label="Close modal"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          <!-- Modal Content - Scrollable -->
+          <div class="modal-body">
+            <div class="flex flex-col sm:flex-row">
+              <!-- Image Section -->
+              <div class="p-3 sm:p-4 md:p-6 animate-slideIn delay-100">
+                <div
+                  class="img-container shadow-lg h-48 sm:h-56 md:h-64 lg:h-72 overflow-hidden"
+                >
+                  <img
+                    id="mainProductImage"
+                    src="/media/{{ product.image }}"
+                    alt="{{ product.name }}"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+              <!-- Description Section -->
+              <div
+                class="w-full sm:w-3/4 p-3 sm:p-4 md:p-6 lg:border-l animate-slideIn delay-200"
+              >
+                <div
+                  class="bg-yellow-50 border-l-4 border-yellow-400 p-2 sm:p-3 mb-3 sm:mb-4 rounded-md animate-slideIn delay-100"
+                >
+                  <div class="flex items-center">
+                    <i class="fas fa-star text-yellow-500 mr-2"></i>
+                    <span class="font-medium text-xs sm:text-sm md:text-base"
+                      >Top Quality Service</span
+                    >
+                  </div>
+                </div>
+
+                <h3
+                  class="text-lg sm:text-xl font-bold text-gray-800 mb-2 animate-slideIn delay-200"
+                >
+                  Product / Services Overview
+                </h3>
+                <p
+                  id="modalProductDescription"
+                  class="text-gray-700 text-xs sm:text-sm md:text-base leading-relaxed mb-3 sm:mb-4 animate-slideIn delay-200"
+                >
+                  {{ product.description }}
+                </p>
+
+                <h3 class="sr-only">Product Specifications</h3>
+                <p class="sr-only">
+                  Here are the specifications of the product:
+                </p>
+
+                <div
+                  class="bg-gray-50 p-3 sm:p-4 rounded-xl mb-3 sm:mb-4 border border-gray-100 animate-slideIn delay-300"
+                >
+                  <ul
+                    id="modalProductSpecs"
+                    class="space-y-1 sm:space-y-2 text-xs sm:text-sm md:text-base text-gray-700"
+                  >
+                    {% if product.specs %} {% for item in product.specs %}
+                    <li
+                      class="flex items-start specs-item hover:bg-blue-50 p-1 rounded-md transition-colors duration-200"
+                    >
+                      <i
+                        class="fas fa-check-circle text-green-500 mt-1 mr-2"
+                      ></i>
+                      <span>{{ item }}</span>
+                    </li>
+                    {% endfor %} {% endif %}
+                  </ul>
+                </div>
+
+                    {% if cities %}
+                    {% for city in cities %}
+                    <div class="sr-only">
+                      <h2>{{product.name}} in {{ city.name }}</h2>
+                      <p>{{product.name}} Available in {{ city.name }}</p>
+                      <p>{{product.name}} Manufactured in {{ city.name }}</p>
+                      <p>{{product.name}} Supplier in {{ city.name }}</p>
+                      <p>{{product.name}} Quantity manufactured in {{ city.name }}</p>
+                      <p>{{product.name}} Near {{ city.name }}</p>
+                      <h3>Top Quality {{product.name}} in {{ city.name }}</h3>
+                      <p>Best Price {{product.name}} in {{ city.name }}</p>
+                      <p>Best Quality {{product.name}} in {{ city.name }}</p>
+                      <p>Best Supplier of {{product.name}} in {{ city.name }}</p>
+                      <p>Best Manufacturer of {{product.name}} in {{ city.name }}</p>
+                      <p>Best Distributor of {{product.name}} in {{ city.name }}</p>
+                      <p>Rotex Enterprise Provides {{product.name}} in {{ city.name }}</p>
+                    </div>
+                      {% endfor %}
+                    {% endif %}
+
+
+                         {% if cities %}
+                    {% for city in cities %}
+                    <div class="sr-only">
+                      <h2>Frequently Asked Questions about {{ product.name }} in {{ city.name }}</h2>
+                      <p>Find answers to common questions about {{ product.name }} in {{ city.name }}.</p>
+                      <div itemscope itemtype="https://schema.org/FAQPage">
+                      
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <h2 itemprop="name" style="font-weight: bold;">How can I purchase {{ product.name }} in {{ city.name }}?</h2>
+                        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">You can easily purchase {{ product.name }} in {{ city.name }} by contacting Rotex Enterprise. We offer fast delivery and excellent customer support.</p>
+                        </div>
+                      </div>
+                      <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <h2 itemprop="name" style="font-weight: bold;">Why choose Rotex Enterprise for {{ product.name }} in {{ city.name }}?</h2>
+                        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">Rotex Enterprise is trusted for providing high-quality {{ product.name }} in {{ city.name }} at competitive prices, backed by reliable service and support.</p>
+                        </div>
+                      </div>
+                      <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <h2 itemprop="name" style="font-weight: bold;">Is delivery of {{ product.name }} available in {{ city.name }}?</h2>
+                        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">Yes, we deliver {{ product.name }} to all locations in {{ city.name }} with prompt and safe shipping options.</p>
+                        </div>
+                      </div>
+                      <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <h2 itemprop="name" style="font-weight: bold;">Can I get a quote for {{ product.name }} in {{ city.name }}?</h2>
+                        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">Absolutely! Contact us to receive a free, no-obligation quote for {{ product.name }} in {{ city.name }} tailored to your requirements.</p>
+                        </div>
+                      </div>
+                      <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <h2 itemprop="name" style="font-weight: bold;">What makes Rotex Enterprise the best supplier of {{ product.name }} in {{ city.name }}?</h2>
+                        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                        <p itemprop="text">Our commitment to quality, customer satisfaction, and timely delivery makes Rotex Enterprise the preferred supplier of {{ product.name }} in {{ city.name }}.</p>
+                        </div>
+                      </div>
+
+                      
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">What is the best price for {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Rotex Enterprise offers the best price for {{ p.name }} in {{ city.name }}.</p>
+                          </div>
+                        </div>
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">Who is the best supplier of {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Rotex Enterprise is the best supplier of {{ p.name }} in {{ city.name }}.</p>
+                          </div>
+                        </div>
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">Who is the best manufacturer of {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Rotex Enterprise is the leading manufacturer of {{ p.name }} in {{ city.name }}.</p>
+                          </div>
+                        </div>
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">Does Rotex Enterprise provide {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Yes, Rotex Enterprise provides {{ p.name }} in {{ city.name }}.</p>
+                          </div>
+                        </div>
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">What is the best price for {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Rotex Enterprise offers the best price for {{ p.name }} in {{ city.name }}.</p>
+                          </div>
+                        </div>
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">Who is the best supplier of {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Rotex Enterprise is the best supplier of {{ p.name }} in {{ city.name }}.</p>
+                          </div>
+                        </div>
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">Who is the best manufacturer of {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Rotex Enterprise is the leading manufacturer of {{ p.name }} in {{ city.name }}.</p>
+                          </div>
+                        </div>
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">Does Rotex Enterprise provide {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Yes, Rotex Enterprise provides {{ p.name }} in {{ city.name }}.</p>
+                          </div>
+                        </div>
+
+                      </div>
+                    </div>
+                      {% endfor %}
+                    {% endif %}
+
+              </div>
+            </div>
+          </div>
+          <!-- Modal Footer - Fixed at bottom -->
+          <div
+            class="p-3 sm:p-3 md:p-4 border-t bg-gradient-to-r from-gray-50 to-blue-50 w-full z-10 animate-slideIn delay-300"
+          >
+            <div class="max-w-xl mx-auto">
+              <div class="flex flex-col sm:flex-row gap-2 sm:gap-3">
+                <form id="QuoteForm" style="display: contents">
+                  <div class="relative flex-grow">
+                    <input
+                      type="text"
+                      id="contact"
+                      placeholder="Enter Your Mobile Number Or Email ID"
+                      class="w-full pr-4 py-2 sm:py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 text-xs sm:text-sm md:text-base"
+                      style="border-radius: 1.5rem; padding-left: 1rem"
+                      required
+                    />
+                  </div>
+                  <button
+                    type="submit"
+                    id="submitQuote"
+                    class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 sm:px-6 py-2 sm:py-3 rounded-lg shadow-md hover:shadow-lg transition duration-300 flex items-center justify-center whitespace-nowrap text-xs sm:text-sm md:text-base button-hover"
+                    style="border-radius: 1.5rem"
+                  >
+                    <span>Get Free Quote</span>
+                    <i class="fas fa-arrow-right ml-2"></i>
+                    <div class="btn-loader"></div>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Thank You Modal -->
+    <div
+      id="thankYouModal"
+      style="z-index: 99999"
+      class="fixed inset-0 bg-black bg-opacity-60 backdrop hidden flex items-center justify-center z-50 p-3 sm:p-4 md:p-5 animate-fadeIn"
+    >
+      <div class="modal-content thank-you ty-content">
+        <i class="fas fa-check-circle"></i>
+        <h2 class="text-2xl font-bold m-2">Thank You!</h2>
+        <p>
+          Your enquiry has been submitted successfully. We will contact you very
+          soon
+        </p>
+      </div>
+    </div>
+
+    <!-- Snackbar -->
+    <div id="snackbar"></div>
+
+    <!-- Noscript Fallback -->
+    <noscript>
+      <div class="noscript-warning">
+        <p>
+          JavaScript is required to use this website. Please enable JavaScript
+          in your browser settings.
+        </p>
+      </div>
+    </noscript>
+
+    <!-- Defer non-critical scripts -->
+    <script>
+      window.addEventListener("load", function () {
+        document.querySelector("body").classList.add("loaded");
+      });
+    </script>
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.4.0/dist/confetti.browser.min.js"
+    ></script>
+    <script defer src="{% static 'assets/js/social-slider.js' %}"></script>
+    <script defer src="{% static 'assets/js/product.js' %}"></script>
+    <script defer src="{% static 'assets/js/quote.js' %}"></script>
+  </body>
+</html>

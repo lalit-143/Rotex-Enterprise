@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Rotex Enterprise - Our Products & Services</title>
+    
+    {% load static %}
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explore Rotex Enterprise's wide range of industrial products and services, including Display Racks, Railing Systems, and more.">
+    <meta name="keywords" content="Rotex Enterprise, industrial products, Display Racks, Railing Systems, Pharma Furniture, Lab Furniture, Barricades">
+    <meta name="author" content="Rotex Enterprise">
+    <meta property="og:title" content="Rotex Enterprise - Our Products & Services">
+    <meta property="og:description" content="Your trusted partner for industrial products and services.">
+    <meta property="og:image" content="{% static 'assets/logo/logo_trans.png' %}">
+    <meta property="og:url" content="https://www.rotexenterprise.com/products">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rotex Enterprise - Products">
+    <meta name="twitter:description" content="Explore our wide range of industrial products and services.">
+    <meta name="twitter:image" content="{% static 'assets/logo/logo_trans.png' %}">
+
+    <!-- Canonical Link -->
+    <link rel="canonical" href="https://www.rotexenterprise.com/products" />
+
+    <!-- Preconnect for external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+    <!-- Critical CSS -->
+    <link rel="stylesheet" href="{% static 'assets/css/preloadar.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/product.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/navbar.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/quote.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/mytailwind.css' %}" />
+
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{% static 'assets/favicon/favicon-96x96.png' %}" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="{% static 'assets/favicon/favicon.svg' %}" />
+    <link rel="shortcut icon" href="{% static 'assets/favicon/favicon.ico' %}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{% static 'assets/favicon/apple-touch-icon.png' %}" />
+    <link rel="manifest" href="{% static 'assets/favicon/site.webmanifest' %}" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Rotex Enterprise - Products",
+      "description": "Explore Rotex Enterprise's wide range of industrial products and services, including Display Racks, Railing Systems, and more.",
+      "url": "https://www.rotexenterprise.com/products/",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Rotex Enterprise",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "{% static 'assets/logo/logo_trans.png' %}"
+        }
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.rotexenterprise.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://www.rotexenterprise.com/products"
+          }
+        ]
+      }
+    }
+    </script>
+  </head>
+
+  <body>
+    <div class="loader-wrapper" role="alert" aria-live="polite">
+      <div class="loader"></div>
+      <div class="loader-section section-left"></div>
+      <div class="loader-section section-right"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="navbar-container">
+        <div class="logo">
+          <img src="{% static 'assets/logo/logo_trans.png' %}" alt="Rotex Enterprise Logo" class="logo-img" loading="lazy">
+          <img src="{% static 'assets/logo/make_in_india.png' %}" alt="Rotex Enterprise - Make In India Logo" class="logo-img-2" loading="lazy"/>
+        </div>
+        <div class="nav-links" id="nav-links">
+          <a href="/" aria-label="Home">HOME</a>
+          <a href="/about" aria-label="About Us">ABOUT</a>
+          <a class="alink" href="/products" aria-label="Products">PRODUCTS</a>
+          <a href="/industries" aria-label="Industries">INDUSTRIES</a>
+          <a href="/quality" aria-label="Quality">QUALITY</a>
+          <a href="/blog" aria-label="Blog">BLOG</a>
+          <a href="/contact" aria-label="Contact Us">CONTACT US</a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </nav>
+
+    <!-- Social Sidebar -->
+    <nav class="social" aria-label="Social Links">
+      <ul>
+          <li>
+              <a href="tel:{{ contact.urgent_phone }}" aria-label="Call Us Now">Call Us Now<i class="fas fa-phone-alt phone"></i></a>
+          </li>
+
+          <li>
+              <a href="https://api.whatsapp.com/send?phone={{ contact.phone1 }}&text=Hello, I am interested to know more about Rotex Enterprise's products and services." target="_blank" aria-label="Whatsapp Us">Whatsapp Us<i class="fab fa-whatsapp"></i></a>
+          </li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" role="banner">
+      <h1 class="hero-title">Products &amp; Services</h1>
+      <p class="hero-subtitle">
+        Your trusted partner for industrial products and services
+      </p>
+      <div class="hero-buttons">
+        <button
+          class="btn-secondary"
+          onclick="smoothScrollTo('our-services', 2000);"
+          aria-label="Scroll to Our Services"
+        >
+          Our Services
+        </button>
+      </div>
+    </section>
+
+    <div class="category-filter" role="navigation" aria-label="Product Categories">
+      <button class="cat-btn" onclick="filterCategory('all')" aria-label="Show All Categories">All</button>
+      <button class="cat-btn" onclick="filterCategory('Display Rack System')" aria-label="Show Display Rack System">Display Rack</button>
+      <button class="cat-btn" onclick="filterCategory('Railing System')" aria-label="Show Railing System">Railing System</button>
+      <button class="cat-btn" onclick="filterCategory('Industrial Piping Solutions')" aria-label="Show Industrial Piping Solutions">Industrial Piping</button>
+      <button class="cat-btn" onclick="filterCategory('Pharma Furniture')" aria-label="Show Pharma Furniture">Pharma Furniture</button>
+      <button class="cat-btn" onclick="filterCategory('Lab Furniture')" aria-label="Show Lab Furniture">Lab Furniture</button>
+      <button class="cat-btn" onclick="filterCategory('Barricades')" aria-label="Show Barricades">Barricades</button>
+    </div>
+
+    <section class="section" aria-labelledby="product-section-title">
+      <h2 id="product-section-title" class="sr-only">Our Products</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {% for p in products %}
+        <div data-category="{{ p.category }}" onclick="openModal('{{ p.slug }}', '{{ p.id }}')" class="card fade-in cursor-pointer" id="product-{{ p.id }}" role="article" aria-labelledby="product-title-{{ p.id }}">
+            <img alt="{{ p.name }}" class="card-img" style="object-fit: cover; object-position: center;" src="/media/{{ p.image }}" loading="lazy" />
+            <div class="card-content">
+                <h3 id="product-title-{{ p.id }}" class="card-title">{{ p.name }}</h3>
+                <p class="card-text line-clamp-2">{{ p.description }}</p>
+                <ul class="list-disc list-inside text-gray-600 mb-4 hidden">
+                    {% if p.specs %}
+                        {% for item in p.specs %}
+                        <li class="flex items-start specs-item hover:bg-blue-50 p-1 rounded-md transition-colors duration-200">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>{{ item }}</span>
+                        </li>
+                        {% endfor %}
+                    {% endif %}
+                </ul>
+                
+                    {% if cities %}
+                    {% for city in cities %}
+                    <div class="sr-only">
+                      <div itemscope itemtype="https://schema.org/FAQPage">
+                        <div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                          <h2 itemprop="name">Where can I find {{ p.name }} in {{ city.name }}?</h2>
+                          <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">You can find top quality {{ p.name }} in {{ city.name }} at Rotex Enterprise.</p>
+                          </div>
+                        </div>
+                      
+                      </div>
+                    </div>
+                      {% endfor %}
+                    {% endif %}
+                <a id="openModal" class="get-quote-btn transition duration-300">Get Best Price</a>
+            </div>
+        </div>
+        {% endfor %}
+        
+
+      </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section id="our-services" class="section" aria-labelledby="services-section-title">
+      <h2 id="services-section-title" class="text-3xl font-bold text-center mb-8 fade-in">Our Services</h2>
+      <p class="text-gray-600 text-center mb-12 fade-in">
+        Comprehensive support for your business
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="service-card fade-in">
+          <i class="fas fa-tools service-icon"></i>
+          <h3 class="service-title">Installation &amp; Setup</h3>
+          <p class="service-text">
+            Professional installation and configuration of all equipment.
+          </p>
+        </div>
+        <div class="service-card fade-in">
+          <i class="fas fa-cogs service-icon"></i>
+          <h3 class="service-title">Maintenance Services</h3>
+          <p class="service-text">
+            Regular maintenance and support to ensure optimal performance.
+          </p>
+        </div>
+        <div class="service-card fade-in">
+          <i class="fas fa-headset service-icon"></i>
+          <h3 class="service-title">Technical Support</h3>
+          <p class="service-text">
+            24/7 technical assistance and problem resolution.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Documentation Section -->
+    <section class="download-section" aria-labelledby="documentation-section-title">
+      <h2 id="documentation-section-title" class="text-2xl font-bold mb-4">Product Documentation</h2>
+      <p class="text-gray-600 mb-8">
+        Download our complete product catalog and technical specifications
+      </p>
+      <a class="download-button" href="#" aria-label="Download Product Catalog">
+        <i class="fas fa-download download-icon"></i>
+        Download Product Catalog
+      </a>
+    </section>
+
+    <!-- Noscript Fallback -->
+    <noscript>
+      <div class="noscript-warning">
+        <p>JavaScript is required to use this website. Please enable JavaScript in your browser settings.</p>
+      </div>
+    </noscript>
+
+    <!-- Defer non-critical scripts -->
+    <script>
+      window.addEventListener("load", function () {
+        document.querySelector("body").classList.add("loaded");
+      });
+    </script>
+    <script defer src="{% static 'assets/js/social-slider.js' %}"></script>
+    <script defer src="{% static 'assets/js/product.js' %}"></script>
+  </body>
+</html>

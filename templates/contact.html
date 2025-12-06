@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Rotex Enterprise - Contact Us</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'assets/css/preloadar.css' %}">
+
+    <meta name="apple-mobile-web-app-title" content="Rotex" />
+    <link rel="icon" type="image/png" href="{% static 'assets/favicon/favicon-96x96.png' %}" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="{% static 'assets/favicon/favicon.svg' %}" />
+    <link rel="shortcut icon" href="{% static 'assets/favicon/favicon.ico' %}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{% static 'assets/favicon/apple-touch-icon.png' %}" />
+    <link rel="manifest" href="{% static 'assets/favicon/site.webmanifest' %}" />
+
+    <link rel="stylesheet" href="https://public.codepenassets.com/css/normalize-5.0.0.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"/>
+
+    <link rel="stylesheet" href="{% static 'assets/css/mytailwind.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/contact.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/navbar.css' %}" />
+
+    <!-- Enhanced Meta Tags for Contact Page -->
+    <meta name="description" content="Contact Rotex Enterprise - Your trusted manufacturer of industrial solutions. Reach us for quality manufacturing, clean room furniture, and stainless steel fabrication. Available 24/7 for inquiries." />
+    <meta name="keywords" content="contact Rotex Enterprise, manufacturing contact, industrial solutions contact, Mumbai manufacturer, business inquiry, quotation request, customer support" />
+    <meta property="og:title" content="Contact Us - Rotex Enterprise | Industrial Solutions" />
+    <meta property="og:description" content="Get in touch with Rotex Enterprise for all your industrial manufacturing needs. Quick response guaranteed." />
+
+    <meta name="author" content="Rotex Enterprise">
+    <meta property="og:image" content="{% static 'assets/logo/logo_trans.png' %}">
+    <meta property="og:url" content="{{ request.build_absolute_uri }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact Rotex Enterprise">
+    <meta name="twitter:description" content="Reach out to Rotex Enterprise for all your business needs.">
+    <meta name="twitter:image" content="{% static 'assets/logo/logo_trans.png' %}">
+    <link rel="canonical" href="{{ request.build_absolute_uri }}">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rotex Enterprise">
+    <meta name="twitter:site" content="@RotexEnterprise">
+    <meta name="twitter:creator" content="@RotexEnterprise">
+    <meta name="theme-color" content="#007BFF">
+    <meta name="msapplication-TileColor" content="#007BFF">
+    <meta name="msapplication-TileImage" content="{% static 'assets/favicon/mstile-150x150.png' %}">
+    <meta name="application-name" content="Rotex Enterprise">
+    <link rel="alternate" hreflang="en" href="{{ request.build_absolute_uri }}">
+
+        <!-- Structured Data for SEO -->
+        <script type="application/ld+json">
+            {
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "name": "Rotex Enterprise",
+              "url": "https://www.rotexenterprise.com/contact/",
+              "logo": "{% static 'assets/logo/logo_trans.png' %}",
+              "sameAs": [
+                "{{ contact.facebook }}",
+                "{{ contact.twitter }}",
+                "{{ contact.instagram }}",
+                "{{ contact.linkdin }}"
+                ],
+                "contactPoint": {
+                  "@type": "ContactPoint",
+                  "telephone": "{{ contact.urgent_phone }}",
+                  "contactType": "customer service",
+                  "areaServed": "Worldwide",
+                  "availableLanguage": "English"
+                }
+              }
+            </script>
+
+</head>
+
+<body>
+    <header>
+        <h1 class="sr-only">Contact Rotex Enterprise</h1>
+    </header>
+
+    <div class="loader-wrapper">
+        <div class="loader">
+        </div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="navbar-container">
+            <div class="logo">
+                <img src="{% static 'assets/logo/logo_trans.png' %}" alt="Rotex Enterprise Logo" class="logo-img" loading="lazy">
+                <img src="{% static 'assets/logo/make_in_india.png' %}" alt="Rotex Enterprise - Make In India Logo" class="logo-img-2" loading="lazy"/>
+              </div>
+              <div class="nav-links" id="nav-links">
+                <a href="/">HOME</a>
+                <a href="/about">ABOUT</a>
+                <a href="/products">PRODUCTS</a>
+                <a href="/industries">INDUSTRIES</a>
+                <a href="/quality">QUALITY</a>
+                <a href="/blog">BLOG</a>
+                <a class="alink" href="/contact">CONTACT US</a>
+              </div>
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        </div>
+    </nav>
+
+    <!-- Social Sidebar -->
+    <nav class="social" aria-label="Social Media Links">
+        <ul>
+            <li>
+                <a href="tel:{{ contact.urgent_phone }}" aria-label="Call us now">Call Us Now<i class="fas fa-phone-alt phone"></i></a>
+            </li>
+
+            <li>
+                <a href="https://api.whatsapp.com/send?phone={{ contact.phone1 }}&text=Hello, I am interested to know more about Rotex Enterprise's products and services." target="_blank" aria-label="Whatsapp us">Whatsapp Us<i class="fab fa-whatsapp"></i></a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section fade-in" role="banner">
+        <div class="container mx-auto px-4 md:px-8 lg:px-16">
+            <h1 class="text-4xl font-bold mb-6">Get in Touch</h1>
+            <p class="text-lg mb-10">We're here to answer your questions and help your business thrive</p>
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="smoothScrollTo('contact-form', 2000);" aria-label="Send a message">Send a Message</button>
+                <a href="tel:{{ contact.phone1 }}" aria-label="Call us now">
+                    <button class="btn-secondary">Call Us Now <i class="fas fa-phone-alt ml-2"></i></button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-info fade-in" role="contentinfo">
+        <div class="container mx-auto px-4 md:px-8 lg:px-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <div class="info-card">
+                <i class="fas fa-map-marker-alt text-blue-600 text-4xl mb-6" aria-hidden="true"></i>
+                <h3 class="text-2xl font-semibold mb-4">Head Office Address</h3>
+                <p class="text-gray-700 mb-4">{{ contact.address }}</p>
+                {% comment %} <button class="" onclick="smoothScrollTo('mymap', 2000);"><a>View On Map</a></button> {% endcomment %}
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-map-marker-alt text-blue-600 text-4xl mb-6" aria-hidden="true"></i>
+                <h3 class="text-2xl font-semibold mb-4">Our Workshop Address</h3>
+                <p class="text-gray-700 mb-4">{{ contact.work_address }}</p>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-phone-alt text-blue-600 text-4xl mb-6" aria-hidden="true"></i>
+                <h3 class="text-2xl font-semibold mb-4">Phone &amp; Email</h3>
+                <a class="hover:underline" href="tel:{{ contact.phone1 }}">
+                    <p class="text-gray-700 mb-2" style="margin-bottom:5px">{{ contact.phone1 }}</p>
+                </a>
+                <a class="hover:underline" href="tel:{{ contact.phone2 }}">
+                    <p class="text-gray-700 mb-2" style="margin-bottom:5px">{{ contact.phone2 }}</p>
+                </a>
+                <a class="hover:underline" href="tel:{{ contact.phone3 }}">
+                    <p class="text-gray-700 mb-2" style="margin-bottom:5px">{{ contact.phone3 }}</p>
+                </a>
+                <a class="hover:underline" href="mailto:{{ contact.email }}">
+                    <p class="text-gray-700 mb-4 line-clamp-2">{{ contact.email }}</p>
+                </a>
+            </div>
+
+            <div class="info-card">
+                <i class="fas fa-clock text-blue-600 text-4xl mb-6" aria-hidden="true"></i>
+                <h3 class="text-2xl font-semibold mb-4">Business Hours</h3>
+                <p class="text-gray-700 mb-2">Monday - Saturday</p>
+                <p class="text-gray-700 mb-2">{{ contact.business_hours }}</p>
+                <p class="text-gray-700">Sunday: Closed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact-form" class="contact-form fade-in" role="form">
+        <div class="container mx-auto px-4 md:px-8 lg:px-16">
+            <div class="form-container">
+                <h2 class="text-3xl font-bold mb-8">Send Us a Message</h2>
+                <form id="contactForm" class="space-y-6" method="post" action="/submit-contact-form" aria-labelledby="contact-form-heading">
+                    {% csrf_token %}
+                    <div>
+                        <label class="block text-gray-700 mb-2" for="name">Person / Company Name</label>
+                        <input class="w-full border border-gray-300 p-3 rounded focus-animate" id="name" name="name"
+                            placeholder="Enter your full name or company name..." type="text" required aria-required="true" />
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-gray-700 mb-2" for="number">Mobile Number</label>
+                            <input class="w-full border border-gray-300 p-3 rounded focus-animate" id="phone"
+                                placeholder="Enter your mobile number..." type="tel" pattern="[0-9]{9,13}" />
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2" for="email">Email Address</label>
+                            <input class="w-full border border-gray-300 p-3 rounded focus-animate" id="email"
+                                placeholder="Enter your email address..." type="email" />
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-gray-700 mb-2" for="message">Message</label>
+                        <textarea class="w-full border border-gray-300 p-3 rounded focus-animate" id="message"
+                            placeholder="Please provide details about your enquiry..." rows="3" required></textarea>
+                    </div>
+                    <button id="submitContact" class="btn-submit" type="submit">Send Message <div class="btn-loader">
+                        </div> <i class="fas fa-paper-plane ml-2"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section id="mymap" class="map-section fade-in" role="region" aria-label="Map">
+        <div class="container mx-auto px-4 md:px-8 lg:px-16">
+            <div class="map-container">
+                <iframe class="w-full h-64 object-cover rounded-lg mb-6"
+                    src="{{ contact.add_url }}"
+                    allowfullscreen="" loading="lazy" aria-label="Map showing {{ contact.address }}"></iframe>
+                <div class="font-semibold">{{ contact.address }}</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgent Assistance -->
+    <section class="urgent-assistance fade-in">
+        <div class="container mx-auto px-4 md:px-8 lg:px-16 text-center">
+            <h2 class="text-3xl font-bold mb-6">Need Urgent Assistance?</h2>
+            <p class="text-lg mb-10">Our customer support team is available to help you with any urgent inquiries.</p>
+            <a href="tel:{{ contact.urgent_phone }}">
+                <button class="btn-primary">Call Our Support Team <i class="fas fa-phone-alt ml-2"></i></button>
+            </a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section fade-in">
+        <div class="container mx-auto px-4 md:px-8 lg:px-16">
+            <h2 class="text-3xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="faq-card">
+                    <h3 class="text-2xl font-semibold mb-4">What are your typical response times?</h3>
+                    <p class="text-gray-700">We aim to respond to all inquiries within 24 hours during business days.
+                        For urgent matters, please call our support line.</p>
+                </div>
+                <div class="faq-card">
+                    <h3 class="text-2xl font-semibold mb-4">Do you offer international shipping?</h3>
+                    <p class="text-gray-700">Yes, we ship our products internationally. Shipping costs and delivery
+                        times vary by location.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Screen Reader Only FAQ Section -->
+<section id="comprehensive-faq" class="sr-only">
+  <h2>Detailed Contact Information FAQ</h2>
+  
+  <!-- General Contact FAQs -->
+  <div class="faq-group">
+    <h3>General Inquiries</h3>
+    <div class="faq-item">
+      <h4>What is the best way to contact Rotex Enterprise?</h4>
+      <p>You can reach us through multiple channels: phone ({{ contact.phone }}), email ({{ contact.email }}), or our online contact form. For urgent matters, call our dedicated support line at {{ contact.urgent_phone }}.</p>
+    </div>
+    <div class="faq-item">
+      <h4>What information should I include in my inquiry?</h4>
+      <p>Please include your company name, contact details, product requirements, quantity needed, and any specific technical specifications to help us serve you better.</p>
+    </div>
+  </div>
+
+  <!-- Business Hours and Response Time -->
+  <div class="faq-group">
+    <h3>Availability and Response Time</h3>
+    <div class="faq-item">
+      <h4>When is the best time to contact Rotex?</h4>
+      <p>Our office is open Monday through Saturday, 9:00 AM to 6:00 PM IST. We provide 24/7 support for urgent matters.</p>
+    </div>
+    <div class="faq-item">
+      <h4>How long does it take to get a quote?</h4>
+      <p>We typically process quote requests within 24 hours during business days. Complex custom projects may require 48-72 hours for detailed quotations.</p>
+    </div>
+  </div>
+
+  <!-- Location and Visit Information -->
+  <div class="faq-group">
+    <h3>Location and Site Visits</h3>
+    <div class="faq-item">
+      <h4>Can I visit your manufacturing facility?</h4>
+      <p>Yes, we welcome client visits to our Mumbai facility. Please schedule appointments in advance through our sales team.</p>
+    </div>
+    <div class="faq-item">
+      <h4>What is your shipping coverage?</h4>
+      <p>We ship products worldwide and have extensive experience in international logistics and documentation.</p>
+    </div>
+  </div>
+
+  <!-- Technical Support -->
+  <div class="faq-group">
+    <h3>Technical Support</h3>
+    <div class="faq-item">
+      <h4>How can I get technical specifications for products?</h4>
+      <p>Contact our technical team through email or phone for detailed product specifications, CAD drawings, or custom requirements.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Do you provide after-sales support?</h4>
+      <p>Yes, we offer comprehensive after-sales support including installation guidance, maintenance support, and warranty service.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Industry-Specific Contact FAQs (Screen Reader Only) -->
+<section id="industry-contact-faq" class="sr-only">
+  <h2>Industry-Specific Contact Information</h2>
+  
+  <!-- Manufacturing Inquiries -->
+  <div class="faq-group">
+    <h3>Manufacturing Solutions</h3>
+    <div class="faq-item">
+      <h4>How can I get custom manufacturing solutions from Rotex?</h4>
+      <p>Contact our manufacturing team at {{ contact.phone }} or email technical specifications to {{ contact.email }} for custom manufacturing requirements.</p>
+    </div>
+    <div class="faq-item">
+      <h4>What manufacturing capabilities does Rotex offer?</h4>
+      <p>We offer comprehensive manufacturing solutions including stainless steel fabrication, precision engineering, and custom industrial solutions.</p>
+    </div>
+  </div>
+
+  <!-- Clean Room Furniture Inquiries -->
+  <div class="faq-group">
+    <h3>Clean Room Solutions</h3>
+    <div class="faq-item">
+      <h4>How can I order clean room furniture?</h4>
+      <p>Contact our clean room solutions team for specialized furniture requirements, complete with material specifications and compliance certificates.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Do you provide clean room consultation?</h4>
+      <p>Yes, our experts provide comprehensive consultation for clean room furniture and equipment requirements.</p>
+    </div>
+  </div>
+
+  <!-- Infrastructure Projects -->
+  <div class="faq-group">
+    <h3>Infrastructure Solutions</h3>
+    <div class="faq-item">
+      <h4>How do I discuss large infrastructure projects?</h4>
+      <p>Schedule a consultation with our infrastructure team for detailed project planning and quotations.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Can Rotex handle nationwide infrastructure projects?</h4>
+      <p>Yes, we manage nationwide infrastructure projects with local support teams across India.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Enhanced Structured Data for AI and Search Engine Detection -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Rotex Enterprise",
+    "description": "Leading manufacturer of industrial solutions with comprehensive customer support",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "{{ contact.phone }}",
+        "contactType": "sales",
+        "availableLanguage": ["English", "Hindi", "Marathi"],
+        "areaServed": "Worldwide",
+        "contactOption": "TollFree",
+        "hoursAvailable": "Mo-Sa 09:00-18:00"
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "{{ contact.urgent_phone }}",
+        "contactType": "emergency",
+        "availableLanguage": ["English", "Hindi", "Marathi"],
+        "areaServed": "Worldwide",
+        "contactOption": "HearingImpairedSupported",
+        "hoursAvailable": "Mo-Su 00:00-24:00"
+      }
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Rotex Enterprise Manufacturing Facility",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "{{ contact.address }}",
+        "addressLocality": "Mumbai",
+        "addressRegion": "Maharashtra",
+        "postalCode": "{{ contact.pincode }}",
+        "addressCountry": "IN"
+      },
+      "hasMap": "https://www.google.com/maps?q=Rotex+Enterprise+Mumbai"
+    },
+    "potentialAction": [
+      {
+        "@type": "Action",
+        "name": "get-quote",
+        "description": "Request a quote for industrial products"
+      },
+      {
+        "@type": "Action",
+        "name": "technical-support",
+        "description": "Get technical assistance and product specifications"
+      }
+    ]
+  }
+}
+</script>
+
+<!-- Customer Support Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CustomerService",
+  "name": "Rotex Enterprise Customer Support",
+  "availableLanguage": ["English", "Hindi", "Marathi"],
+  "areaServed": "Worldwide",
+  "serviceType": [
+    "Technical Support",
+    "Sales Inquiry",
+    "Product Information",
+    "After-sales Service"
+  ],
+  "hoursAvailable": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "opens": "09:00",
+    "closes": "18:00"
+  }
+}
+</script>
+
+<!-- Business Engagement Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BuyAction",
+  "potentialAction": {
+    "@type": "CommunicateAction",
+    "recipient": {
+      "@type": "Organization",
+      "name": "Rotex Enterprise"
+    },
+    "object": {
+      "@type": "Message",
+      "description": "Business inquiry for industrial products and solutions"
+    }
+  }
+}
+</script>
+
+<!-- Contact Methods Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Contact Methods",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "ContactPoint",
+        "name": "Sales Department",
+        "telephone": "{{ contact.phone }}",
+        "email": "{{ contact.email }}"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "ContactPoint",
+        "name": "Technical Support",
+        "telephone": "{{ contact.urgent_phone }}"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "ContactPoint",
+        "name": "Online Support",
+        "url": "https://www.rotexenterprise.com/contact"
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Social Presence Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Rotex Enterprise",
+  "sameAs": [
+    "{{ contact.facebook }}",
+    "{{ contact.linkdin }}",
+    "{{ contact.twitter }}",
+    "{{ contact.instagram }}"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "{{ contact.phone }}",
+    "email": "{{ contact.email }}"
+  }
+}
+</script>
+
+<!-- Enhanced Product Inquiry Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "category": "Industrial Manufacturing",
+  "offers": {
+    "@type": "AggregateOffer",
+    "offerCount": "1000+",
+    "priceCurrency": "INR",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+      "@type": "Organization",
+      "name": "Rotex Enterprise",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "{{ contact.phone }}",
+        "contactType": "sales"
+      }
+    }
+  },
+  "hasProductReturnPolicy": {
+    "@type": "ProductReturnPolicy",
+    "productReturnDays": "30",
+    "merchantReturnDays": "30"
+  }
+}
+</script>
+
+<!-- Service Locations Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Industrial Manufacturing",
+  "provider": {
+    "@type": "Organization",
+    "name": "Rotex Enterprise"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Mumbai"
+    },
+    {
+      "@type": "State",
+      "name": "Maharashtra"
+    },
+    {
+      "@type": "Country",
+      "name": "India"
+    }
+  ],
+  "availableChannel": [
+    {
+      "@type": "ServiceChannel",
+      "name": "Office Visit",
+      "serviceUrl": "https://www.rotexenterprise.com/contact",
+      "servicePhone": "{{ contact.phone }}",
+      "serviceLocation": {
+        "@type": "Place",
+        "name": "Rotex Enterprise Headquarters"
+      }
+    },
+    {
+      "@type": "ServiceChannel",
+      "name": "Online Support",
+      "serviceUrl": "https://www.rotexenterprise.com/support"
+    }
+  ]
+}
+</script>
+
+<!-- Business Knowledge Graph -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "name": "Rotex Manufacturing Division",
+      "description": "Custom manufacturing and fabrication solutions"
+    },
+    {
+      "@type": "Organization",
+      "name": "Rotex Clean Room Solutions",
+      "description": "Specialized clean room furniture and equipment"
+    },
+    {
+      "@type": "Organization",
+      "name": "Rotex Infrastructure Division",
+      "description": "Infrastructure and large-scale project solutions"
+    }
+  ],
+  "knowsAbout": [
+    "Industrial Manufacturing",
+    "Stainless Steel Fabrication",
+    "Clean Room Furniture",
+    "Infrastructure Solutions",
+    "Custom Fabrication",
+    "Quality Control",
+    "Project Management"
+  ]
+}
+</script>
+
+<!-- Business Hours Schema with Holidays -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "specialOpeningHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "00:00",
+      "closes": "00:00",
+      "description": "Closed"
+    }
+  ]
+}
+</script>
+
+<!-- Enhanced Meta Tags -->
+<meta name="format-detection" content="telephone=yes" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="geo.region" content="IN-MH" />
+<meta name="geo.placename" content="Mumbai" />
+<meta name="geo.position" content="19.0760;72.8777" />
+<meta name="ICBM" content="19.0760, 72.8777" />
+<meta name="contact:inquiry-types" content="Sales, Technical Support, Custom Projects, Infrastructure Solutions" />
+<meta name="contact:response-priority" content="High" />
+<meta name="contact:service-area" content="Global, India, Maharashtra, Mumbai" />
+<meta name="business:industry-type" content="Manufacturing, Industrial Solutions, Clean Room Equipment" />
+<meta name="business:certifications" content="ISO 9001:2015, ISO 14001:2015, ISO 45001:2018" />
+    <!-- Footer -->
+    <footer id="footerbg" class="footer fade-in" role="contentinfo">
+        <div class="container mx-auto px-4 md:px-8 lg:px-16 text-center">
+            <h3 class="text-2xl font-semibold mb-6">Connect with us</h3>
+            <div class="space-x-4">
+                <a class="text-blue-600 hover:text-blue-800 hover-animate" href="{{ contact.linkdin }}" target="_blank" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin text-3xl"></i></a>
+                <a class="text-blue-600 hover:text-blue-800 hover-animate" href="{{ contact.facebook }}" target="_blank" aria-label="Facebook">
+                    <i class="fab fa-facebook text-3xl"></i></a>
+                <a class="text-blue-600 hover:text-blue-800 hover-animate" href="{{ contact.twitter }}" target="_blank" aria-label="Twitter">
+                    <i class="fab fa-twitter text-3xl"></i></a>
+                <a class="text-blue-600 hover:text-blue-800 hover-animate" href="{{ contact.instagram }}" target="_blank" aria-label="Instagram">
+                    <i class="fab fa-instagram text-3xl"></i></a>
+            </div>
+            <img class="socialqr" src="{% static 'assets/img/instaqr.png' %}" alt="Instagram QR - Rotex Enterprise">
+        </div>
+    </footer>
+
+    <!-- Thank You Modal -->
+    <div id="thankYouModal" class="modal">
+        <div class="modal-content thank-you ty-content">
+            <i class="fas fa-check-circle"></i>
+            <h2 class="text-2xl font-bold m-2">Thank You!</h2>
+            <p>Your enquiry has been submitted successfully. We will contact you very soon</p>
+        </div>
+    </div>
+
+    <!-- Snackbar Modal -->
+    <div id="snackbar"></div>
+
+    <script>
+        window.addEventListener('load', function () {
+            document.querySelector('body').classList.add("loaded")
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.4.0/dist/confetti.browser.min.js"></script>
+    <script defer src="{% static 'assets/js/social-slider.js' %}"></script>
+    <script defer src="{% static 'assets/js/contact.js' %}"></script>
+</body>
+
+</html>

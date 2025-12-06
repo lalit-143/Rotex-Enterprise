@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Industries We Serve - Rotex Enterprise</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'assets/css/preloadar.css' %}">
+
+    <meta name="description" content="Discover how Rotex Enterprise provides innovative solutions across various industries with cutting-edge technology and expertise." />
+    <meta name="keywords" content="Rotex Enterprise, industries, innovative solutions, technology, industry expertise" />
+    <meta name="author" content="Rotex Enterprise" />
+    <meta property="og:title" content="Industries We Serve - Rotex Enterprise" />
+    <meta property="og:description" content="Explore the industries served by Rotex Enterprise with tailored solutions and advanced technology." />
+    <meta property="og:image" content="{% static 'assets/logo/logo_trans.png' %}" />
+    <meta property="og:url" content="https://www.rotexenterprise.com/industries" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Industries We Serve - Rotex Enterprise" />
+    <meta name="twitter:description" content="Learn how Rotex Enterprise transforms industries with innovative solutions and expertise." />
+    <meta name="twitter:image" content="{% static 'assets/logo/logo_trans.png' %}" />
+
+    <meta name="apple-mobile-web-app-title" content="Rotex" />
+    <link rel="icon" type="image/png" href="{% static 'assets/favicon/favicon-96x96.png' %}" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="{% static 'assets/favicon/favicon.svg' %}" />
+    <link rel="shortcut icon" href="{% static 'assets/favicon/favicon.ico' %}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{% static 'assets/favicon/apple-touch-icon.png' %}" />
+    <link rel="manifest" href="{% static 'assets/favicon/site.webmanifest' %}" />
+
+    <link rel="canonical" href="https://www.rotexenterprise.com/industries" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="preload" href="https://public.codepenassets.com/css/normalize-5.0.0.min.css" as="style" />
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" as="style" />
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" as="style" />
+    <link rel="stylesheet" href="https://public.codepenassets.com/css/normalize-5.0.0.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" />
+    <link rel="stylesheet" href="{% static 'assets/css/industries.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/navbar.css' %}" />
+    <link rel="stylesheet" href="{% static 'assets/css/mytailwind.css' %}" />
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Rotex Enterprise",
+          "url": "https://www.rotexenterprise.com/industries/",
+          "logo": "{% static 'assets/logo/logo_trans.png' %}",
+          "sameAs": [
+            "{{ contact.facebook }}",
+            "{{ contact.twitter }}",
+            "{{ contact.instagram }}",
+            "{{ contact.linkdin }}"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "{{ contact.urgent_phone }}",
+              "contactType": "customer service",
+              "areaServed": "Worldwide",
+              "availableLanguage": "English"
+            }
+          }
+        </script>
+
+</head>
+
+<body class="bg-gradient-to-r from-blue-50 to-blue-100">
+
+    <div class="loader-wrapper">
+        <div class="loader" aria-hidden="true"></div>
+        <div class="loader-section section-left" aria-hidden="true"></div>
+        <div class="loader-section section-right" aria-hidden="true"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="navbar-container">
+            <div class="logo">
+                <img src="{% static 'assets/logo/logo_trans.png' %}" alt="Rotex Enterprise Logo" class="logo-img" loading="lazy">
+                <img src="{% static 'assets/logo/make_in_india.png' %}" alt="Rotex Enterprise - Make In India Logo" class="logo-img-2" loading="lazy"/>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="/" aria-label="Navigate to Home">HOME</a>
+                <a href="/about" aria-label="Navigate to About Us">ABOUT</a>
+                <a href="/products" aria-label="Navigate to Products">PRODUCTS</a>
+                <a class="alink" href="/industries" aria-label="Navigate to Industries">INDUSTRIES</a>
+                <a href="/quality" aria-label="Navigate to Quality">QUALITY</a>
+                <a href="/blog" aria-label="Navigate to Blog">BLOG</a>
+                <a href="/contact" aria-label="Navigate to Contact Us">CONTACT US</a>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- Social Sidebar -->
+    <nav class="social" aria-label="Social Links">
+        <ul>
+            <li>
+                <a href="tel:{{ contact.urgent_phone }}" aria-label="Call Us Now">Call Us Now<i class="fas fa-phone-alt phone"></i></a>
+            </li>
+            <li>
+                <a href="https://api.whatsapp.com/send?phone={{ contact.phone1 }}&text=Hello, I am interested to know more about Rotex Enterprise's products and services." target="_blank" aria-label="Whatsapp Us">Whatsapp Us<i class="fab fa-whatsapp"></i></a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in">
+        <h1 class="hero-title">Industries We Serve</h1>
+        <p class="hero-subtitle">Rotex Enterprise provides innovative solutions across a wide range of industries. Our expertise and cutting-edge technology enable us to meet the unique challenges of each sector we serve.</p>
+        <div class="hero-buttons">
+            <button class="btn-secondary" onclick="smoothScrollTo('our-approach', 2000);" aria-label="Learn About Our Approach">Our Approach</button>
+        </div>
+    </section>
+
+    <main id="mainbg" class="container mx-auto px-4 py-8 md:px-8 lg:px-16 xl:px-24">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            {% for i in industries %}
+            <article id="industry{{ i.id }}" class="card zoom-in" aria-labelledby="industry-title-{{ i.id }}">
+                <img alt="{{ i.name }}" class="w-full h-48 object-cover" height="400" src="/media/{{ i.image }}" width="100%" loading="lazy" />
+                <div class="p-4">
+                    <h2 id="industry-title-{{ i.id }}" class="text-xl font-bold mb-2">{{ i.name }}</h2>
+                    <p class="text-gray-600">{{ i.description }}</p>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+
+        <section id="our-approach" class="py-8 fade-in">
+            <h2 class="text-3xl font-bold text-center mb-4 fade-in">Our Approach</h2>
+            <p class="text-center text-gray-600 mb-8 fade-in">
+                Our expertise enables us to meet the unique challenges of each sector we serve.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <article class="acard slide-in-left">
+                    <h3 class="text-xl font-bold mb-2">Industry Analysis</h3>
+                    <p class="text-gray-600">
+                        We conduct thorough research to understand the unique challenges and opportunities in each industry.
+                    </p>
+                </article>
+                <article class="acard slide-in-right">
+                    <h3 class="text-xl font-bold mb-2">Customized Solutions</h3>
+                    <p class="text-gray-600">
+                        Our team develops tailored solutions that address the specific needs of each sector.
+                    </p>
+                </article>
+                <article class="acard zoom-in">
+                    <h3 class="text-xl font-bold mb-2">Cutting-edge Technology</h3>
+                    <p class="text-gray-600">
+                        We leverage the latest advancements to provide innovative and efficient solutions.
+                    </p>
+                </article>
+                <article class="acard slide-in-left">
+                    <h3 class="text-xl font-bold mb-2">Ongoing Support</h3>
+                    <p class="text-gray-600">
+                        We offer continuous support and updates to ensure long-term success for our clients.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="text-center py-12 fade-in">
+            <h2 class="text-2xl font-bold mb-4">Ready to Transform Your Industry?</h2>
+            <p class="text-gray-600 mb-6">
+                Discover how Rotex Enterprise can help you overcome challenges and drive innovation in your specific industry.
+            </p>
+            <a class="btn" href="/contact" aria-label="Contact Us Today">
+                Contact Us Today
+            </a>
+        </section>
+    </main>
+
+    <!-- FAQ Section for SEO Optimization (Screen Reader Only) -->
+    <section id="faq" class="sr-only">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>What industries does Rotex serve?</h3>
+        <p>Rotex serves industries such as Engineering, Infrastructure, Manufacturing, Pharmaceutical, and Retail.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why choose Rotex for industrial solutions?</h3>
+        <p>Rotex is known for its high-quality products, innovative designs, and commitment to customer satisfaction, backed by ISO certifications.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How does Rotex support the Engineering industry?</h3>
+        <p>Rotex provides durable and innovative fabrication solutions tailored to the needs of the Engineering industry.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What makes Rotex a trusted name in Manufacturing?</h3>
+        <p>Rotex's advanced infrastructure and skilled professionals ensure high-quality manufacturing solutions for global customers.</p>
+      </div>
+    </section>
+
+    <!-- Structured Data for FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What industries does Rotex serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex serves industries such as Engineering, Infrastructure, Manufacturing, Pharmaceutical, and Retail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why choose Rotex for industrial solutions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex is known for its high-quality products, innovative designs, and commitment to customer satisfaction, backed by ISO certifications."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Rotex support the Engineering industry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex provides durable and innovative fabrication solutions tailored to the needs of the Engineering industry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes Rotex a trusted name in Manufacturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex's advanced infrastructure and skilled professionals ensure high-quality manufacturing solutions for global customers."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Additional FAQ Section for SEO Optimization (Screen Reader Only) -->
+    <section id="additional-faq" class="sr-only">
+      <h2>Additional Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>What is Rotex's expertise in Infrastructure solutions?</h3>
+        <p>Rotex specializes in providing durable and innovative fabrication solutions for infrastructure projects, ensuring quality and reliability.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How does Rotex support the Pharmaceutical industry?</h3>
+        <p>Rotex offers clean room furniture and stainless-steel fabrication tailored to the stringent requirements of the Pharmaceutical industry.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What makes Rotex a reliable partner for Retail solutions?</h3>
+        <p>Rotex's innovative designs and high-quality fabrication ensure effective and aesthetic retail solutions for global customers.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why is Rotex trusted for Engineering projects?</h3>
+        <p>Rotex's advanced infrastructure and skilled professionals deliver precision-engineered solutions for complex engineering projects.</p>
+      </div>
+    </section>
+
+    <!-- Structured Data for Additional FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Rotex's expertise in Infrastructure solutions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex specializes in providing durable and innovative fabrication solutions for infrastructure projects, ensuring quality and reliability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Rotex support the Pharmaceutical industry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex offers clean room furniture and stainless-steel fabrication tailored to the stringent requirements of the Pharmaceutical industry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes Rotex a reliable partner for Retail solutions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex's innovative designs and high-quality fabrication ensure effective and aesthetic retail solutions for global customers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is Rotex trusted for Engineering projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex's advanced infrastructure and skilled professionals deliver precision-engineered solutions for complex engineering projects."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Comprehensive Industry-Specific FAQ Section (Screen Reader Only) -->
+    <section id="industry-specific-faq" class="sr-only">
+      <h2>Industry Solutions FAQ</h2>
+      
+      <!-- Engineering Industry -->
+      <div class="faq-group">
+        <h3>Engineering Solutions</h3>
+        <div class="faq-item">
+          <h4>What types of engineering solutions does Rotex provide?</h4>
+          <p>Rotex provides custom fabrication, precision engineering, and mechanical solutions including laser cutting work, bending work, and specialized equipment manufacturing.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What engineering materials does Rotex work with?</h4>
+          <p>Rotex works with stainless steel, mild steel, and various metal alloys, offering both mechanical and electro-polished finishes.</p>
+        </div>
+      </div>
+
+      <!-- Pharmaceutical Industry -->
+      <div class="faq-group">
+        <h3>Pharmaceutical Solutions</h3>
+        <div class="faq-item">
+          <h4>What clean room furniture does Rotex manufacture?</h4>
+          <p>Rotex manufactures clean room chairs, stools, instruments trolleys, medical furniture, and specialized storage solutions for pharmaceutical environments.</p>
+        </div>
+        <div class="faq-item">
+          <h4>How does Rotex ensure pharmaceutical industry standards?</h4>
+          <p>Rotex adheres to strict quality control measures and maintains ISO certifications to ensure all products meet pharmaceutical industry requirements.</p>
+        </div>
+      </div>
+
+      <!-- Retail Industry -->
+      <div class="faq-group">
+        <h3>Retail Solutions</h3>
+        <div class="faq-item">
+          <h4>What retail display solutions does Rotex offer?</h4>
+          <p>Rotex offers display shelves, garment racks, browser racks, storage cabinets, and customized retail furniture solutions.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Can Rotex provide custom retail solutions?</h4>
+          <p>Yes, Rotex specializes in creating custom retail solutions including specialized display units, storage systems, and shop fixtures.</p>
+        </div>
+      </div>
+
+      <!-- Infrastructure -->
+      <div class="faq-group">
+        <h3>Infrastructure Solutions</h3>
+        <div class="faq-item">
+          <h4>What infrastructure products does Rotex manufacture?</h4>
+          <p>Rotex manufactures railings, barricades, bus shelters, and various infrastructure components using high-quality materials.</p>
+        </div>
+        <div class="faq-item">
+          <h4>What types of railings does Rotex produce?</h4>
+          <p>Rotex produces glass railings, balcony railings, footpath railings, and custom-designed railings for various applications.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product-Specific FAQ (Screen Reader Only) -->
+    <section id="product-specific-faq" class="sr-only">
+      <h2>Product Solutions FAQ</h2>
+      <div class="faq-item">
+        <h3>What specialized products does Rotex manufacture?</h3>
+        <p>Rotex manufactures electro-polished pipes, elbows, and tees, clean room furniture, display fixtures, and infrastructure components.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What are the quality standards of Rotex products?</h3>
+        <p>All Rotex products are manufactured under ISO certified processes, ensuring durability, precision, and excellent finish.</p>
+      </div>
+    </section>
+
+    <!-- Additional Structured Data for Enhanced SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What types of engineering solutions does Rotex provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex provides custom fabrication, precision engineering, and mechanical solutions including laser cutting work, bending work, and specialized equipment manufacturing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What clean room furniture does Rotex manufacture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex manufactures clean room chairs, stools, instruments trolleys, medical furniture, and specialized storage solutions for pharmaceutical environments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What retail display solutions does Rotex offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex offers display shelves, garment racks, browser racks, storage cabinets, and customized retail furniture solutions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What infrastructure products does Rotex manufacture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex manufactures railings, barricades, bus shelters, and various infrastructure components using high-quality materials."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What specialized products does Rotex manufacture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotex manufactures electro-polished pipes, elbows, and tees, clean room furniture, display fixtures, and infrastructure components."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the quality standards of Rotex products?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All Rotex products are manufactured under ISO certified processes, ensuring durability, precision, and excellent finish."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Industry-Specific Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Rotex Enterprise",
+      "description": "Leading manufacturer of industrial fabrication, clean room furniture, and infrastructure solutions",
+      "knowsAbout": [
+        "Engineering Fabrication",
+        "Pharmaceutical Clean Room Furniture",
+        "Retail Display Solutions",
+        "Infrastructure Components",
+        "Stainless Steel Fabrication",
+        "Custom Metal Manufacturing"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Product",
+            "name": "Clean Room Furniture",
+            "category": "Pharmaceutical Industry Solutions"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Product",
+            "name": "Display Fixtures",
+            "category": "Retail Solutions"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Product",
+            "name": "Infrastructure Components",
+            "category": "Infrastructure Solutions"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Product",
+            "name": "Custom Fabrication",
+            "category": "Engineering Solutions"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <script>
+        window.addEventListener('load', function () {
+            document.querySelector('body').classList.add("loaded")
+        });
+    </script>
+    <script defer src="{% static 'assets/js/social-slider.js' %}"></script>
+    <script defer src="{% static 'assets/js/industries.js' %}"></script>
+</body>
+
+</html>

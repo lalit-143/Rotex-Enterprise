@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - Rotex Enterprise | Retail Solutions</title>
+
+    {% load static %}
+    <meta name="description" content="Rotex Enterprise is a leading manufacturer and supplier of Industrial Fabrication Work, Clean Room Furniture, and Stainless-Steel Fabrication. Based in Mumbai, Maharashtra, we deliver durable, innovative, and high-quality products globally." />
+    <meta name="keywords" content="Rotex Enterprise, Industrial Fabrication, Clean Room Furniture, Stainless-Steel Fabrication, Mumbai Manufacturer, ISO Certifications, Durable Products, Innovative Designs, Global Supplier" />
+    <meta name="author" content="Rotex Enterprise" />
+    <meta property="og:title" content="About - Rotex Enterprise" />
+    <meta property="og:description" content="Rotex Enterprise specializes in Industrial Fabrication Work, Clean Room Furniture, and Stainless-Steel Fabrication. Discover our globally acclaimed products and certifications." />
+    <meta property="og:image" content="{% static 'assets/logo/logo_trans.png' %}" />
+    <meta property="og:url" content="https://www.rotexenterprise.com/about" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="About - Rotex Enterprise" />
+    <meta name="twitter:description" content="Rotex Enterprise is a trusted name in Industrial Fabrication, Clean Room Furniture, and Stainless-Steel Fabrication. Learn more about our innovative and durable products." />
+    <meta name="twitter:image" content="{% static 'assets/logo/logo_trans.png' %}" />
+
+    <!-- Added canonical link -->
+    <link rel="canonical" href="https://www.rotexenterprise.com/about" />
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Rotex Enterprise",
+        "url": "https://www.rotexenterprise.com/about/",
+        "logo": "{% static 'assets/logo/logo_trans.png' %}",
+        "sameAs": [
+          "{{ contact.facebook }}",
+          "{{ contact.twitter }}",
+          "{{ contact.instagram }}",
+          "{{ contact.linkdin }}"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "{{ contact.urgent_phone }}",
+            "contactType": "customer service",
+            "areaServed": "Worldwide",
+            "availableLanguage": "English"
+          }
+        }
+      </script>
+
+    <!-- Added robots meta tag -->
+    <meta name="robots" content="index, follow" />
+
+    <link rel="preload" href="{% static 'assets/css/preloadar.css' %}" as="style" />
+    <link rel="stylesheet" href="{% static 'assets/css/preloadar.css' %}" />
+    <link rel="icon" type="image/png" href="{% static 'assets/favicon/favicon-96x96.png' %}" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="{% static 'assets/favicon/favicon.svg' %}" />
+    <link rel="shortcut icon" href="{% static 'assets/favicon/favicon.ico' %}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{% static 'assets/favicon/apple-touch-icon.png' %}" />
+    <link rel="manifest" href="{% static 'assets/favicon/site.webmanifest' %}" />
+
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" as="style" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    
+    <link href="{% static 'assets/css/about.css' %}" rel="stylesheet" />
+    <link href="{% static 'assets/css/navbar.css' %}" rel="stylesheet" />
+    <link rel="stylesheet" href="{% static 'assets/css/mytailwind.css' %}" />
+  </head>
+
+  <body>
+    <div class="loader-wrapper">
+      <div class="loader"></div>
+      <div class="loader-section section-left"></div>
+      <div class="loader-section section-right"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="navbar-container">
+        <div class="logo">
+          <img src="{% static 'assets/logo/logo_trans.png' %}" alt="Rotex Enterprise Logo" class="logo-img" loading="lazy">
+          <img src="{% static 'assets/logo/make_in_india.png' %}" alt="Rotex Enterprise - Make In India Logo" class="logo-img-2" loading="lazy"/>
+        </div>
+        <div class="nav-links" id="nav-links">
+          <a href="/">HOME</a>
+          <a class="alink" href="/about">ABOUT</a>
+          <a href="/products">PRODUCTS</a>
+          <a href="/industries">INDUSTRIES</a>
+          <a href="/quality">QUALITY</a>
+          <a href="/blog">BLOG</a>
+          <a href="/contact">CONTACT US</a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </nav>
+
+    <!-- Social Sidebar -->
+    <nav class="social" role="navigation" aria-label="Social Media Links">
+      <ul>
+        <li>
+            <a href="tel:{{ contact.urgent_phone }}">Call Us Now<i class="fas fa-phone-alt phone"></i></a>
+        </li>
+        <li>
+            <a href="https://api.whatsapp.com/send?phone={{ contact.phone1 }}&text=Hello, I am interested to know more about Rotex Enterprise's products and services." target="_blank" rel="noopener noreferrer">Whatsapp Us<i class="fab fa-whatsapp"></i></a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in">
+      <h1 class="hero-title">About Rotex Enterprise</h1>
+      <p class="hero-subtitle">
+        Building the future through engineering excellence
+      </p>
+      <p class="hero-desc">
+        Rotex Enterprise began with a simple vision and is now a leader in
+        industrial solutions. Our progress is built on innovation, strong
+        values, and a promise to serve our clients better.
+      </p>
+      <div class="hero-buttons">
+        <a href="/quality/#our-certificate" class="btn-secondary"> Our Certifications </a>
+      </div>
+    </section>
+
+    <main class="container mx-auto px-4 lg:px-12 py-4" role="main">
+      <section class="section grid grid-cols-1 md:grid-cols-2 gap-8 fade-in">
+        <div class="card hover-zoom hover-bg">
+          <i class="fas fa-bullseye text-4xl text-blue-600 mb-4"></i>
+          <h2 class="hover-text">Our Mission</h2>
+          <p>
+            Our goal is to provide new and smart industrial solutions that help
+            businesses grow, improve efficiency, and maintain top quality while
+            always ensuring customer happiness and satisfaction.
+          </p>
+        </div>
+        <div class="card hover-zoom hover-bg">
+          <i class="fas fa-award text-4xl text-blue-600 mb-4"></i>
+          <h2 class="hover-text">Our Vision</h2>
+          <p>
+            We aim to become the leading global name in industrial solutions,
+            known for creative ideas, reliable quality, and a strong commitment
+            to nature, sustainability, and long-term growth.
+          </p>
+        </div>
+      </section>
+      <section class="section fade-in">
+        <h2>Our Core Values</h2>
+        <p>The principles that guide everything we do</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="card hover-shadow">
+            <i class="fas fa-shield-alt text-4xl text-blue-600 mb-4"></i>
+            <h3 class="hover-text">Quality</h3>
+            <p>
+              We uphold the highest standards in all our products and services.
+            </p>
+          </div>
+          <div class="card hover-shadow">
+            <i class="fas fa-users text-4xl text-blue-600 mb-4"></i>
+            <h3 class="hover-text">Customer Focus</h3>
+            <p>Our clients' success drives us and keeps us always motivated.</p>
+          </div>
+          <div class="card hover-shadow">
+            <i class="fas fa-lightbulb text-4xl text-blue-600 mb-4"></i>
+            <h3 class="hover-text">Innovation</h3>
+            <p>We constantly evolve and adapt to overcome future challenges.</p>
+          </div>
+        </div>
+      </section>
+      <section class="section fade-in">
+        <h2>Our Leadership Team</h2>
+        <p>Meet the experts behind our success</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="card hover-shadow">
+            <img src="{% static 'assets/img/men-icon.png' %}" alt="Ganpat Choudhary - Company Chairman & Director" loading="lazy" />
+            <h3 class="myteam hover-text">Ganpat Choudhary</h3>
+            <p class="myteam text-blue-600">Company Chairman & Director</p>
+          </div>
+          <div class="card hover-shadow">
+            <img src="{% static 'assets/img/men-icon.png' %}" alt="Manohar Choudhary - Production Head" loading="lazy" />
+            <h3 class="myteam hover-text">Manohar Choudhary</h3>
+            <p class="myteam text-blue-600">Production Head</p>
+          </div>
+          <div class="card hover-shadow">
+            <img src="{% static 'assets/img/men-icon.png' %}" alt="Ganpat Choudhary - Marketing Head & Research" loading="lazy" />
+            <h3 class="myteam hover-text">Ganpat Choudhary</h3>
+            <p class="myteam text-blue-600">Marketing Head & Research</p>
+          </div>
+        </div>
+      </section>
+      <section class="section fade-in">
+        <h2>Why Choose Us</h2>
+        <p>What sets us apart from the competition</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="card hover-shadow">
+            <h3 class="hover-text">Industry Expertise</h3>
+            <ul>
+              <li>
+                <i class="fas fa-check text-blue-600 mr-2"></i>Innovative
+                approach to solving industry challenges
+              </li>
+              <li>
+                <i class="fas fa-check text-blue-600 mr-2"></i>Specialized
+                knowledge across multiple sectors
+              </li>
+              <li>
+                <i class="fas fa-check text-blue-600 mr-2"></i>Dedicated to
+                continuous growth and improvement
+              </li>
+            </ul>
+          </div>
+          <div class="card hover-shadow">
+            <h3 class="hover-text">Customer Commitment</h3>
+            <ul>
+              <li>
+                <i class="fas fa-check text-blue-600 mr-2"></i>Customized
+                solutions to match your needs
+              </li>
+              <li>
+                <i class="fas fa-check text-blue-600 mr-2"></i>Long-term
+                partnerships for business growth
+              </li>
+              <li>
+                <i class="fas fa-check text-blue-600 mr-2"></i>High-quality
+                products with reliable service
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="faq" class="section fade-in sr-only">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <h3>What is Rotex known for?</h3>
+          <p>Rotex is renowned for its high-quality engineering, fabrication, and manufacturing solutions tailored to various industries.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why choose Rotex?</h3>
+          <p>Rotex stands out due to its commitment to quality, innovation, and customer satisfaction, backed by certifications like ISO 9001 and ISO 14001.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What industries does Rotex serve?</h3>
+          <p>Rotex serves industries such as Engineering, Infrastructure, Manufacturing, Pharmaceutical, and Retail.</p>
+        </div>
+      </section>
+
+      <!-- Structured Data for FAQ Schema -->
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Rotex known for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rotex is renowned for its high-quality engineering, fabrication, and manufacturing solutions tailored to various industries."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why choose Rotex?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rotex stands out due to its commitment to quality, innovation, and customer satisfaction, backed by certifications like ISO 9001 and ISO 14001."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What industries does Rotex serve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rotex serves industries such as Engineering, Infrastructure, Manufacturing, Pharmaceutical, and Retail."
+            }
+          }
+        ]
+      }
+      </script>
+
+      <!-- Enhanced Content for SEO Optimization (Screen Reader Only) -->
+      <section id="about-us" class="sr-only">
+        <h1>About Rotex</h1>
+        <p>Rotex is a leading manufacturer and supplier of Industrial Fabrication Work, Clean Room Furniture, and Stainless-Steel Fabrication. Based in Mumbai, Maharashtra, we serve customers globally with a commitment to quality, innovation, and timely delivery.</p>
+        <p>Our product range includes cooling racks, garment storage cabinets, wheeled chairs, stainless steel bar chairs, stainless steel stools, and stainless-steel cross-over benches. These products are globally acclaimed for their durability, unique design, and smooth operation.</p>
+        <p>With a state-of-the-art infrastructural setup equipped with the latest technological advancements, Rotex efficiently meets the voluminous demands of customers worldwide. Our skilled professionals bring extensive industrial experience to ensure excellence in every product we manufacture.</p>
+        <p>Rotex is proud to hold certifications such as ISO 9001, ISO 14001, and ISO 45001, reflecting our dedication to quality and environmental standards. We are also recognized for our Udyam certification, showcasing our commitment to sustainable business practices.</p>
+        <p>We are keen on establishing long-term business relationships and invite you to include Rotex in your approved vendor list. Send us your purchase inquiries to receive competitive rates and terms tailored to your needs.</p>
+      </section>
+
+      <!-- Additional FAQ Section for SEO Optimization (Screen Reader Only) -->
+      <section id="additional-faq" class="sr-only">
+        <h2>More Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <h3>What certifications does Rotex hold?</h3>
+          <p>Rotex holds ISO 9001, ISO 14001, ISO 45001, and Udyam certifications, reflecting our commitment to quality and sustainability.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What makes Rotex a top metal manufacturer?</h3>
+          <p>Rotex's expertise in stainless steel fabrication, innovative designs, and commitment to quality make us a top metal manufacturer.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How does Rotex support global customers?</h3>
+          <p>Rotex's advanced infrastructure and skilled professionals enable us to meet the demands of global customers efficiently and effectively.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What industries benefit from Rotex's products?</h3>
+          <p>Industries such as Engineering, Infrastructure, Manufacturing, Pharmaceutical, and Retail benefit from Rotex's high-quality products.</p>
+        </div>
+      </section>
+
+      <!-- Structured Data for Enhanced FAQ Schema -->
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What certifications does Rotex hold?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rotex holds ISO 9001, ISO 14001, ISO 45001, and Udyam certifications, reflecting our commitment to quality and sustainability."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What makes Rotex a top metal manufacturer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rotex's expertise in stainless steel fabrication, innovative designs, and commitment to quality make us a top metal manufacturer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Rotex support global customers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rotex's advanced infrastructure and skilled professionals enable us to meet the demands of global customers efficiently and effectively."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What industries benefit from Rotex's products?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Industries such as Engineering, Infrastructure, Manufacturing, Pharmaceutical, and Retail benefit from Rotex's high-quality products."
+            }
+          }
+        ]
+      }
+      </script>
+    </main>
+
+    <!-- Added no-script fallback for better SEO -->
+    <noscript>
+      <p>This website requires JavaScript to function properly. Please enable JavaScript in your browser settings.</p>
+    </noscript>
+
+    <script>
+      window.addEventListener("load", function () {
+        document.querySelector("body").classList.add("loaded");
+      });
+    </script>
+    <script src="{% static 'assets/js/social-slider.js' %}" defer></script>
+    <script src="{% static 'assets/js/about.js' %}" defer></script>
+  </body>
+</html>

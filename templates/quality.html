@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotex Enterprise - Quality</title>
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'assets/css/preloadar.css' %}">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Discover Rotex Enterprise's commitment to quality through ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018 certifications. Learn about our rigorous quality control processes and standards in manufacturing." />
+    <meta name="keywords" content="ISO 9001:2015, ISO 14001:2015, ISO 45001:2018, quality control, quality management, manufacturing standards, material testing, quality assurance, Rotex Enterprise, quality certification" />
+    <meta name="author" content="Rotex Enterprise">
+    <meta property="og:title" content="Quality Standards & Certifications - Rotex Enterprise" />
+    <meta property="og:description" content="Explore Rotex Enterprise's quality management systems, ISO certifications, and commitment to manufacturing excellence. Leading standards in industrial fabrication." />
+    <meta property="og:image" content="{% static 'assets/logo/logo_trans.png' %}">
+    <meta property="og:url" content="https://www.rotexenterprise.com/quality">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Quality Standards & Certifications - Rotex Enterprise" />
+    <meta name="twitter:description" content="Discover our ISO certifications and quality management systems. Rotex Enterprise - Setting industry standards in manufacturing quality." />
+    <meta name="twitter:image" content="{% static 'assets/logo/logo_trans.png' %}">
+
+    <meta name="apple-mobile-web-app-title" content="Rotex" />
+    <link rel="icon" type="image/png" href="{% static 'assets/favicon/favicon-96x96.png' %}" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="{% static 'assets/favicon/favicon.svg' %}" />
+    <link rel="shortcut icon" href="{% static 'assets/favicon/favicon.ico' %}" />
+    <link rel="apple-touch-icon" sizes="180x180" href="{% static 'assets/favicon/apple-touch-icon.png' %}" />
+    <link rel="manifest" href="{% static 'assets/favicon/site.webmanifest' %}" />
+
+    <!-- Preconnect for external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://public.codepenassets.com">
+
+    <!-- Critical CSS -->
+    <link rel="stylesheet" href="https://public.codepenassets.com/css/normalize-5.0.0.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/Modaal/0.4.4/css/modaal.min.css'>
+    <link rel="stylesheet" href="{% static 'assets/css/mytailwind.css' %}"/>
+    <link rel="stylesheet" href="{% static 'assets/css/pdf-modal.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/quality.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/navbar.css' %}">
+
+    <!-- Defer non-critical CSS -->
+    <link rel="preload" href="{% static 'assets/css/quality.css' %}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="{% static 'assets/css/quality.css' %}"></noscript>
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Rotex Enterprise",
+        "url": "https://www.rotexenterprise.com/quality/",
+        "logo": "{% static 'assets/logo/logo_trans.png' %}",
+        "sameAs": [
+        "{{ contact.facebook }}",
+        "{{ contact.twitter }}",
+        "{{ contact.instagram }}",
+        "{{ contact.linkdin }}"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "{{ contact.urgent_phone }}",
+            "contactType": "customer service",
+            "areaServed": "Worldwide",
+            "availableLanguage": "English"
+        }
+        }
+    </script>
+
+    <!-- Enhanced Structured Data for AI and Search Engine Detection -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Organization", "ManufacturingBusiness"],
+  "name": "Rotex Enterprise",
+  "url": "https://www.rotexenterprise.com/quality",
+  "description": "ISO certified manufacturer specializing in industrial fabrication, clean room furniture, and quality-controlled manufacturing solutions",
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "name": "ISO 9001:2015",
+      "description": "Quality Management System certification ensuring consistent product quality"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "name": "ISO 14001:2015",
+      "description": "Environmental Management System certification for sustainable manufacturing"
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "certification",
+      "name": "ISO 45001:2018",
+      "description": "Occupational Health and Safety certification for workplace safety"
+    }
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Quality Control Services",
+        "description": "Comprehensive quality control and testing services for manufacturing"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Quality Documentation",
+        "description": "Detailed quality certificates and compliance documentation"
+      }
+    }
+  ],
+  "potentialAction": [
+    {
+      "@type": "SearchAction",
+      "target": "https://www.rotexenterprise.com/quality/certificates",
+      "name": "View Quality Certificates"
+    },
+    {
+      "@type": "SearchAction",
+      "target": "https://www.rotexenterprise.com/quality/standards",
+      "name": "View Quality Standards"
+    }
+  ]
+}
+</script>
+
+<!-- Product Quality Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "category": "Industrial Manufacturing",
+  "hasProductReturnPolicy": {
+    "@type": "ProductReturnPolicy",
+    "productReturnDays": "30",
+    "merchantReturnDays": "30"
+  },
+  "hasMerchantReturnPolicy": {
+    "@type": "MerchantReturnPolicy",
+    "applicableCountry": "IN",
+    "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Quality Standards",
+      "value": "ISO 9001:2015"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Material Quality",
+      "value": "High-Grade Stainless Steel"
+    }
+  ]
+}
+</script>
+
+<!-- Quality Process Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Rotex Quality Control Process",
+  "description": "Comprehensive quality control process for manufacturing excellence",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Material Inspection",
+      "text": "Rigorous testing of raw materials for quality assurance"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Production Quality Control",
+      "text": "Continuous monitoring during manufacturing process"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Final Quality Check",
+      "text": "Comprehensive inspection of finished products"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Documentation",
+      "text": "Generation of quality certificates and test reports"
+    }
+  ]
+}
+</script>
+
+<!-- BreadcrumbList Schema for Navigation -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rotexenterprise.com"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Quality",
+      "item": "https://www.rotexenterprise.com/quality"
+    }
+  ]
+}
+</script>
+
+<!-- Technical Specification Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechnicalSpecification",
+  "conformsTo": [
+    {
+      "@type": "QualityStandard",
+      "name": "ISO 9001:2015",
+      "description": "Quality Management System Standard"
+    },
+    {
+      "@type": "QualityStandard",
+      "name": "ISO 14001:2015",
+      "description": "Environmental Management System Standard"
+    }
+  ]
+}
+</script>
+
+<!-- WebSite Schema with Quality Section -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Rotex Enterprise Quality Standards",
+  "url": "https://www.rotexenterprise.com",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.rotexenterprise.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/rotex-enterprise",
+    "https://twitter.com/rotexenterprise",
+    "https://www.facebook.com/rotexenterprise"
+  ]
+}
+</script>
+
+<!-- Meta Tags for AI and Search Engine Detection -->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+
+<!-- Enhanced Meta Description -->
+<meta name="description" content="Rotex Enterprise: ISO 9001:2015, 14001:2015, and 45001:2018 certified manufacturer. Specializing in quality-controlled industrial fabrication, clean room furniture, and infrastructure solutions. Advanced quality testing and certification." />
+
+<!-- Additional Meta Keywords -->
+<meta name="keywords" content="ISO certification, quality control, manufacturing standards, quality testing, material quality, industrial fabrication, clean room furniture, quality management system, quality assurance, Rotex Enterprise, quality documentation, industrial standards" />
+
+<!-- Open Graph Tags for Better Social Sharing -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Quality Standards & Certifications | Rotex Enterprise" />
+<meta property="og:description" content="Discover Rotex Enterprise's commitment to quality excellence through ISO certifications, advanced quality control processes, and industry-leading standards." />
+<meta property="og:site_name" content="Rotex Enterprise" />
+<meta property="og:locale" content="en_US" />
+
+<!-- Manufacturing Process Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Rotex Manufacturing Quality Processes",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Thing",
+        "name": "Raw Material Testing",
+        "description": "Chemical composition analysis, physical properties testing, and material certification verification"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Thing",
+        "name": "Production Quality Control",
+        "description": "In-process quality checks, dimensional verification, and compliance monitoring"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Thing",
+        "name": "Finishing Quality",
+        "description": "Surface finish inspection, coating quality verification, and aesthetic quality control"
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Industry Standards Compliance Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SpecialAnnouncement",
+  "category": "https://schema.org/BusinessAnnouncement",
+  "name": "Rotex Quality Certifications and Standards",
+  "text": "Rotex Enterprise maintains multiple ISO certifications and industry standards compliance",
+  "announcementLocation": {
+    "@type": "Organization",
+    "name": "Rotex Enterprise",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    }
+  },
+  "datePosted": "2025-06-13"
+}
+</script>
+
+<!-- Quality Assurance Program Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Rotex Quality Assurance Program",
+  "description": "Comprehensive quality control and assurance procedures",
+  "provider": {
+    "@type": "Organization",
+    "name": "Rotex Enterprise"
+  },
+  "hasCourseInstance": [
+    {
+      "@type": "CourseInstance",
+      "courseMode": "Quality Control",
+      "description": "Material testing and verification procedures"
+    },
+    {
+      "@type": "CourseInstance",
+      "courseMode": "Quality Assurance",
+      "description": "Manufacturing process quality control"
+    },
+    {
+      "@type": "CourseInstance",
+      "courseMode": "Quality Documentation",
+      "description": "Certification and compliance documentation"
+    }
+  ]
+}
+</script>
+
+<!-- Professional Service Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Rotex Quality Control Services",
+  "description": "Professional quality control and testing services for industrial manufacturing",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Quality Control Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Material Testing",
+          "description": "Comprehensive material quality testing services"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Quality Certification",
+          "description": "Product quality certification and documentation"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Process Validation",
+          "description": "Manufacturing process validation and quality control"
+        }
+      }
+    ]
+  }
+}
+</script>
+
+<!-- Article Schema for Quality Content -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Understanding Rotex's Quality Standards and Processes",
+  "description": "Detailed overview of quality control processes, certifications, and standards at Rotex Enterprise",
+  "keywords": "quality control, ISO certification, manufacturing standards, quality testing",
+  "articleSection": "Quality Management",
+  "articleBody": "Rotex Enterprise maintains the highest quality standards through comprehensive quality management systems, including ISO 9001:2015, ISO 14001:2015, and ISO 45001:2018 certifications. Our quality control processes cover material testing, production monitoring, and final product verification.",
+  "author": {
+    "@type": "Organization",
+    "name": "Rotex Enterprise"
+  },
+  "datePublished": "2025-06-13",
+  "dateModified": "2025-06-13"
+}
+</script>
+
+<!-- Quality Rating Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Rating",
+  "ratingValue": "5",
+  "bestRating": "5",
+  "worstRating": "1",
+  "ratingCount": "500",
+  "reviewCount": "450",
+  "name": "Quality Management System Rating",
+  "description": "Customer satisfaction rating for Rotex quality management system"
+}
+</script>
+
+<!-- Knowledge Graph Enhancement -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Rotex Quality Expertise Areas",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Thing",
+        "name": "Quality Management Systems",
+        "description": "ISO certified quality management processes"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Thing",
+        "name": "Material Testing",
+        "description": "Advanced material testing and verification procedures"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Thing",
+        "name": "Process Validation",
+        "description": "Manufacturing process validation and monitoring"
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Additional Meta Tags for Enhanced Detection -->
+<meta name="classification" content="Manufacturing Quality Control" />
+<meta name="target" content="all" />
+<meta name="coverage" content="Worldwide" />
+<meta name="distribution" content="Global" />
+<meta name="rating" content="General" />
+<meta name="revisit-after" content="7 days" />
+<meta name="subject" content="Industrial Manufacturing Quality Standards" />
+<meta name="abstract" content="Comprehensive quality control and certification information for Rotex Enterprise manufacturing processes" />
+<meta name="topic" content="Manufacturing Quality Control" />
+<meta name="summary" content="Quality standards, certifications, and processes at Rotex Enterprise" />
+<meta name="classification" content="Business" />
+<meta name="category" content="Manufacturing" />
+
+</head>
+
+<body>
+
+    <div class="loader-wrapper">
+        <div class="loader">
+        </div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <img src="{% static 'assets/logo/logo_trans.png' %}" alt="Rotex Enterprise Logo" class="logo-img" loading="lazy">
+                <img src="{% static 'assets/logo/make_in_india.png' %}" alt="Rotex Enterprise - Make In India Logo" class="logo-img-2" loading="lazy"/>
+              </div>
+            <div class="nav-links" id="nav-links">
+                <a href="/" aria-label="Navigate to Home">HOME</a>
+                <a href="/about" aria-label="Navigate to About Us">ABOUT</a>
+                <a href="/products" aria-label="Navigate to Products">PRODUCTS</a>
+                <a href="/industries" aria-label="Navigate to Industries">INDUSTRIES</a>
+                <a class="alink" href="/quality" aria-label="Navigate to Quality">QUALITY</a>
+                <a href="/blog" aria-label="Navigate to Blog">BLOG</a>
+                <a href="/contact" aria-label="Navigate to Contact Us">CONTACT US</a>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- Social Sidebar -->
+    <nav class="social">
+        <ul>
+            <li>
+                <a href="tel:{{ contact.urgent_phone }}" aria-label="Call us now">Call Us Now<i class="fas fa-phone-alt phone"></i></a>
+            </li>
+            <li>
+                <a href="https://api.whatsapp.com/send?phone={{ contact.phone1 }}&text=Hello, I am interested to know more about Rotex Enterprise's products and services." target="_blank" aria-label="Whatsapp us">Whatsapp Us<i class="fab fa-whatsapp"></i></a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in">
+        <h1 class="hero-title">Quality Excellence</h1>
+        <p class="hero-subtitle">Our unwavering commitment to quality in every product and service</p>
+        <div class="hero-buttons">
+            <button class="btn-primary" onclick="smoothScrollTo('our-certificate', 2000);" aria-label="Scroll to Our Certifications">Our Certifications</button>
+            <button class="btn-secondary" onclick="smoothScrollTo('our-quality-process', 2000);" aria-label="Scroll to Quality Process">Quality Process</button>
+        </div>
+    </section>
+
+    <main id="mainbg" class="container mx-auto px-2 py-4 lg:px-8 xl:px-12">
+
+        <!-- Metrics Section -->
+        <section class="metrics mx-auto px-4 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 nopx">
+            <h2 class="sr-only">Quality Metrics</h2>
+            <div class="metric-card slide-up">
+                <div class="metric-icon"><i class="fas fa-star" aria-hidden="true"></i></div>
+                <h3 class="metric-value">99.8%</h3>
+                <p class="metric-label">First-Pass Yield</p>
+                <p class="metric-description">Products that pass quality inspection on the first attempt</p>
+            </div>
+            <div class="metric-card slide-up">
+                <div class="metric-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3 class="metric-value">&lt;0.1%</h3>
+                <p class="metric-label">Defect Rate</p>
+                <p class="metric-description">Industry-leading low defect rate across all product lines</p>
+            </div>
+            <div class="metric-card slide-up">
+                <div class="metric-icon"><i class="fas fa-search"></i></div>
+                <h3 class="metric-value">100%</h3>
+                <p class="metric-label">Traceability</p>
+                <p class="metric-description">Complete traceability of all components and processes</p>
+            </div>
+            <div class="metric-card slide-up">
+                <div class="metric-icon"><i class="fas fa-clock"></i></div>
+                <h3 class="metric-value">24hr</h3>
+                <p class="metric-label">Response Time</p>
+                <p class="metric-description">Maximum response time for quality-related inquiries</p>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="our-certificate" class="certifications nopx">
+            <h2 class="section-title fade-in">Our Certifications</h2>
+            <p class="section-subtitle fade-in">Internationally recognized standards that validate our commitment to
+                quality
+            </p>
+
+            <!-- IMG Certifications -->
+            <div class="certification-cards grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+
+                <div class="certification-card slide-up">
+                    <img src="/media/{{ certi.iso1_image }}" alt="{{ certi.iso1_name }} Certification - Rotex Enterprise"
+                        class="certificate-img" loading="lazy">
+                    <h3 class="certification-title">{{ certi.iso1_name }}</h3>
+                </div>
+
+                <div class="certification-card slide-up">
+                    <img src="/media/{{ certi.iso2_image }}" alt="{{ certi.iso2_name }} Certification - Rotex Enterprise"
+                        class="certificate-img" loading="lazy">
+                    <h3 class="certification-title">{{ certi.iso2_name }}</h3>
+                </div>
+
+                <div class="certification-card slide-up">
+                    <img src="/media/{{ certi.iso3_image }}" alt="{{ certi.iso3_name }} Certification - Rotex Enterprise"
+                        class="certificate-img" loading="lazy">
+                    <h3 class="certification-title">{{ certi.iso3_name }}</h3>
+                </div>
+
+            </div>
+
+            <!-- PDF Certifications -->
+
+            <div class="certification-cards grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+
+                {% if certi.show_gst == True %}
+                <div href="/media/{{ certi.gst_pdf }}" class="pdf certification-card slide-up">
+                    <img src="{% static 'assets/img/certificate/gst-logo.jpg' %}" alt="GST Certificate - Rotex Enterprise" class="certificate-img-pdf" loading="lazy">
+                    <h3 class="certification-title">GST Certificate</h3>
+                </div> 
+                {% endif %}
+
+                {% if certi.show_udyam == True %}
+                <div href="/media/{{ certi.udyam_pdf }}" class="pdf certification-card slide-up">
+                    <img src="{% static 'assets/img/certificate/udyam-logo.png' %}" alt="UDYAM Certificate - Rotex Enterprise"
+                        class="certificate-img-pdf" loading="lazy">
+                    <h3 class="certification-title">UDYAM Certificate</h3>
+                </div>
+                {% endif %}
+                
+            </div> 
+
+        </section>
+
+        <!-- Quality Control Process Section -->
+        <section id="our-quality-process" class="quality-process nopx">
+            <h2 class="section-title fade-in">Quality Control Process</h2>
+            <p class="section-subtitle fade-in">Our comprehensive approach to ensuring product excellence</p>
+            <div class="process-cards grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="process-card slide-up">
+                    <div class="process-icon"><i class="fas fa-bolt" aria-hidden="true"></i></div>
+                    <h3 class="process-title">Material Testing</h3>
+                    <p class="process-description">Rigorous testing of all raw materials and components to ensure they
+                        meet
+                        our exacting standards.</p>
+                </div>
+                <div class="process-card slide-up">
+                    <div class="process-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="process-title">Production Quality Control</h3>
+                    <p class="process-description">Continuous monitoring throughout the manufacturing process to
+                        identify
+                        and address issues immediately.</p>
+                </div>
+                <div class="process-card slide-up">
+                    <div class="process-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3 class="process-title">Final Inspection</h3>
+                    <p class="process-description">Comprehensive testing of finished products to ensure they meet all
+                        quality and performance requirements.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quality Standards FAQ Section (Screen Reader Only) -->
+        <section id="quality-faq" class="sr-only">
+          <h2>Quality Standards and Certifications</h2>
+          
+          <!-- Certification FAQs -->
+          <div class="faq-group">
+            <h3>Certifications</h3>
+            <div class="faq-item">
+              <h4>What certifications does Rotex Enterprise hold?</h4>
+              <p>Rotex holds ISO 9001:2015 (Quality Management), ISO 14001:2015 (Environmental Management), ISO 45001:2018 (Occupational Health and Safety), and Udyam Registration certifications.</p>
+            </div>
+            <div class="faq-item">
+              <h4>How does ISO 9001:2015 certification benefit customers?</h4>
+              <p>ISO 9001:2015 certification ensures consistent quality, structured processes, and continuous improvement in all our manufacturing and service delivery.</p>
+            </div>
+            <div class="faq-item">
+              <h4>What is the significance of ISO 14001 certification?</h4>
+              <p>ISO 14001 certification demonstrates our commitment to environmental responsibility and sustainable manufacturing practices.</p>
+            </div>
+          </div>
+
+          <!-- Quality Control FAQs -->
+          <div class="faq-group">
+            <h3>Quality Control Processes</h3>
+            <div class="faq-item">
+              <h4>How does Rotex ensure product quality?</h4>
+              <p>We implement rigorous quality control measures at every stage of manufacturing, from material selection to final inspection, ensuring consistent product excellence.</p>
+            </div>
+            <div class="faq-item">
+              <h4>What quality testing methods does Rotex use?</h4>
+              <p>Rotex employs advanced testing methods including dimensional accuracy checks, material composition analysis, and durability testing for all products.</p>
+            </div>
+            <div class="faq-item">
+              <h4>How does Rotex maintain quality in custom fabrication?</h4>
+              <p>We follow strict quality protocols, use precision machinery, and conduct thorough inspections to ensure custom fabrication meets exact specifications.</p>
+            </div>
+          </div>
+
+          <!-- Material Quality FAQs -->
+          <div class="faq-group">
+            <h3>Material Standards</h3>
+            <div class="faq-item">
+              <h4>What material quality standards does Rotex follow?</h4>
+              <p>Rotex adheres to international material quality standards, using only certified raw materials that meet industry specifications.</p>
+            </div>
+            <div class="faq-item">
+              <h4>How does Rotex ensure stainless steel quality?</h4>
+              <p>We source high-grade stainless steel and perform rigorous testing to ensure material composition, finish quality, and corrosion resistance.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Quality Commitment Section (Screen Reader Only) -->
+        <section id="quality-commitment" class="sr-only">
+          <h2>Our Quality Commitment</h2>
+          <p>Rotex Enterprise maintains the highest standards of quality through comprehensive quality management systems, skilled workforce, and state-of-the-art manufacturing facilities.</p>
+          <p>Our commitment to quality extends beyond certifications to include continuous improvement, employee training, and customer satisfaction.</p>
+        </section>
+
+        <!-- Additional Quality FAQs Section (Screen Reader Only) -->
+        <section id="extended-quality-faq" class="sr-only">
+          
+          <!-- Manufacturing Excellence FAQs -->
+          <div class="faq-group">
+            <h3>Manufacturing Excellence</h3>
+            <div class="faq-item">
+              <h4>What manufacturing standards does Rotex follow?</h4>
+              <p>Rotex follows international manufacturing standards including ISO guidelines, industry-specific regulations, and custom quality parameters for specialized products.</p>
+            </div>
+            <div class="faq-item">
+              <h4>How does Rotex maintain precision in manufacturing?</h4>
+              <p>We use advanced CNC machinery, laser cutting technology, and precision measurement tools, combined with skilled craftsmanship to ensure exact specifications.</p>
+            </div>
+            <div class="faq-item">
+              <h4>What is Rotex's quality inspection process?</h4>
+              <p>Our quality inspection process includes multi-stage checks, dimensional verification, material testing, finish quality assessment, and final product validation.</p>
+            </div>
+          </div>
+
+          <!-- Industry-Specific Quality FAQs -->
+          <div class="faq-group">
+            <h3>Industry-Specific Quality Standards</h3>
+            <div class="faq-item">
+              <h4>How does Rotex ensure pharmaceutical grade quality?</h4>
+              <p>We maintain cleanroom conditions for pharmaceutical furniture manufacturing, use FDA-compliant materials, and follow GMP guidelines for pharmaceutical industry products.</p>
+            </div>
+            <div class="faq-item">
+              <h4>What quality measures are taken for retail products?</h4>
+              <p>Our retail products undergo stress testing, finish durability checks, and aesthetic quality control to ensure long-lasting performance in high-traffic environments.</p>
+            </div>
+            <div class="faq-item">
+              <h4>How does Rotex maintain infrastructure product quality?</h4>
+              <p>Infrastructure products undergo rigorous load testing, weather resistance checks, and compliance verification with safety standards.</p>
+            </div>
+          </div>
+
+          <!-- Customer Satisfaction FAQs -->
+          <div class="faq-group">
+            <h3>Quality Assurance and Customer Satisfaction</h3>
+            <div class="faq-item">
+              <h4>What is Rotex's quality guarantee?</h4>
+              <p>We offer comprehensive quality guarantees including material quality assurance, workmanship warranty, and after-sales support for all our products.</p>
+            </div>
+            <div class="faq-item">
+              <h4>How does Rotex handle quality concerns?</h4>
+              <p>We have a dedicated quality control team that promptly addresses any quality concerns, provides immediate resolution, and implements preventive measures.</p>
+            </div>
+            <div class="faq-item">
+              <h4>What quality documentation does Rotex provide?</h4>
+              <p>We provide detailed quality certificates, material test reports, dimensional reports, and product compliance documentation with every order.</p>
+            </div>
+          </div>
+
+          <!-- Technology and Innovation FAQs -->
+          <div class="faq-group">
+            <h3>Quality Through Technology</h3>
+            <div class="faq-item">
+              <h4>How does technology improve Rotex's quality control?</h4>
+              <p>We utilize advanced quality control software, digital measurement tools, and automated testing equipment to ensure consistent quality standards.</p>
+            </div>
+            <div class="faq-item">
+              <h4>What quality monitoring systems does Rotex use?</h4>
+              <p>We employ real-time quality monitoring systems, statistical process control, and automated inspection systems throughout our manufacturing process.</p>
+            </div>
+          </div>
+        </section>
+
+    </main>
+
+    <!-- Call to Action Section -->
+    <section class="cta nopx">
+        <div class="cta-content fade-in">
+            <h2 class="cta-title">Experience Our Quality Difference</h2>
+            <p class="cta-subtitle">Contact us today to learn more about our quality processes and how they can benefit
+                your business.</p>
+            <div class="cta-buttons">
+                <a href="/contact">
+                    <button class="btn-primary" aria-label="Contact Us">Contact Us</button>
+                </a>
+                <a href="/products">
+                    <button class="btn-secondary" aria-label="View Products">View Products</button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close" aria-label="Close modal">&times;</span>
+            <img id="modalImage" src="" alt="Certificate Image" class="modal-image" loading="lazy">
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener('load', function () {
+          document.querySelector('body').classList.add("loaded")
+        });
+      </script>
+
+    <!-- Defer non-critical JS -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js' defer></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/Modaal/0.4.4/js/modaal.min.js' defer></script>
+    <script src="{% static 'assets/js/social-slider.js' %}" defer></script>
+    <script src="{% static 'assets/js/quality.js' %}" defer></script>
+
+</body>
+
+</html>
+
+
+
